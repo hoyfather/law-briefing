@@ -1,0 +1,9 @@
+# 빌드 없이 site/ 폴더를 그대로 게시 (site/ 는 src/build.py 가 생성)
+[build]
+  publish = "site"
+  command = ""
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Robots-Tag = "noindex"

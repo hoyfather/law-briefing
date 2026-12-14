@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>건축법령 월간 브리핑</title>
+<style>
+@font-face{font-family:'CJ ONLYONE';src:url('fonts/cj-onlyone-400.woff') format('woff');font-weight:400}
+@font-face{font-family:'CJ ONLYONE';src:url('fonts/cj-onlyone-700.woff') format('woff');font-weight:700}
+@font-face{font-family:'CJ ONLYONE';src:url('fonts/cj-onlyone-800.woff') format('woff');font-weight:800}
+
+:root{--ink:#16181d;--sub:#5b616b;--line:#dfe3e8;--blue:#0b62d6;--red:#d93a2f}
+*{box-sizing:border-box}
+html,body{margin:0;background:#f3f4f6;color:var(--ink);font-family:'CJ ONLYONE','Malgun Gothic',sans-serif;word-break:keep-all}
+.page{max-width:1040px;margin:0 auto;padding:28px 20px 40px}
+header{display:flex;align-items:flex-end;gap:16px;border-bottom:3px solid var(--ink);padding-bottom:12px}
+header .t1{font-size:28px;font-weight:800;color:var(--blue);letter-spacing:-.02em}
+header .t2{font-size:14px;color:var(--sub);margin-top:4px}
+header img{height:34px;margin-left:auto}
+.ptitle{display:none}
+.latest{margin-top:20px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px 20px;display:flex;gap:20px;align-items:center}
+.latest .k{font-size:13px;color:var(--sub)}
+.latest .h{font-size:21px;font-weight:800;margin:4px 0 6px;line-height:1.3}
+.latest .s{font-size:14px;color:#3a3f47;line-height:1.55}
+.latest a.go{flex:none;background:var(--ink);color:#fff;text-decoration:none;border-radius:8px;padding:11px 18px;font-size:15px;font-weight:700}
+.tools{display:flex;gap:10px;align-items:center;margin:22px 0 10px;flex-wrap:wrap}
+.tools h2{font-size:18px;font-weight:800;margin:0 auto 0 0}
+.tools input{font:inherit;font-size:14px;border:1px solid #c9ced6;border-radius:8px;padding:8px 12px;width:260px;max-width:100%}
+.tools button{font:inherit;font-size:14px;background:#fff;border:1px solid #c9ced6;border-radius:8px;padding:8px 12px;cursor:pointer}
+table{width:100%;border-collapse:separate;border-spacing:0;background:#fff;border:1px solid #c9ced6;border-radius:10px;overflow:hidden;font-size:14px;line-height:1.5}
+th{background:#eef0f3;text-align:left;font-weight:700;padding:9px 12px;white-space:nowrap}
+td{padding:10px 12px;border-top:1px solid var(--line);vertical-align:top}
+td.vol{font-weight:800;white-space:nowrap}
+td.vol span{display:block;font-weight:400;color:var(--sub);font-size:13px}
+td.topic a{color:var(--ink);font-weight:700;text-decoration:none;font-size:15px}
+td.topic a:hover{text-decoration:underline}
+td.topic div{color:#3a3f47;font-size:13px;margin-top:3px}
+td.law{color:#3a3f47;font-size:13px}
+td.eff{white-space:nowrap}
+.st{display:inline-block;margin-top:4px;font-size:12px;font-weight:700;border-radius:4px;padding:1px 7px}
+.st.soon{background:#fdecea;color:#b3261e}
+.st.on{background:#eef0f3;color:#3a3f47}
+.pre{display:inline-block;font-size:12px;font-weight:700;color:#8a5200;background:#fff3df;border-radius:4px;padding:1px 7px;margin-left:6px;vertical-align:2px}
+td.go a{display:inline-block;white-space:nowrap;color:var(--blue);text-decoration:none;font-weight:700;border:1px solid #b9d0f2;border-radius:6px;padding:4px 10px;font-size:13px}
+tr.hide{display:none}
+.empty{background:#fff;border:1px dashed #c9ced6;border-radius:10px;padding:28px;text-align:center;color:var(--sub)}
+footer{margin-top:18px;font-size:13px;color:var(--sub);line-height:1.6}
+@media (max-width:700px){
+ header .t1{font-size:22px} header img{height:26px}
+ .latest{flex-direction:column;align-items:stretch} .latest a.go{text-align:center}
+ table,thead,tbody,tr,td{display:block} thead,th{display:none}
+ table{border:none;background:none}
+ tr{background:#fff;border:1px solid var(--line);border-radius:10px;margin-bottom:10px;padding:4px 0}
+ td{border:none;padding:4px 14px}
+ td.vol span{display:inline;margin-left:6px}
+}
+@page{size:A4 portrait;margin:14mm 14mm 12mm}
+@media print{
+ html,body{background:#fff}
+ .page{max-width:none;padding:0}
+ .latest,.tools,td.go,th.go,.noprint{display:none!important}
+ .ptitle{display:block;font-size:22px;font-weight:800;margin:16px 0 4px}
+ .tools{margin:4px 0 8px}
+ table{font-size:12px;border-radius:0}
+ td.topic a{font-size:13px}
+ td,th{padding:6px 8px}
+ tr{break-inside:avoid}
+}
+
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <div><div class="t1">건축법령 월간 브리핑</div>
+    <div class="t2">CJ대한통운 건설부문 기술팀 · 매월 마지막 주 게시 · 건축법 · 장애인등편의법 · 주차장법 개정사항</div></div>
+    <img src="img/logo.png" alt="CJ대한통운 건설부문">
+  </header>
+  
+  <div class="ptitle">발행 목록 (갑지) · 총 0호</div>
+  <div class="tools">
+    <h2>발행 목록 <span style="font-size:14px;font-weight:400;color:#5b616b">총 0호</span></h2>
+    <input id="q" type="search" placeholder="주제 · 조문 · 키워드 검색" aria-label="검색">
+    <button onclick="print()">갑지 인쇄</button>
+  </div>
+  <div class="empty">아직 게시된 호가 없습니다. 2027년 1월 말 첫 호가 게시됩니다.</div>
+  <footer>
+    출처 : 국가법령정보센터(law.go.kr) 원문 · 제 · 개정문 대조. 마지막 법령 점검 : 2026. 12. 14.<br>
+    본 자료는 요약 참고자료이며, 적용 전 국가법령정보센터 원문을 확인하십시오. 문의 : 기술팀
+  </footer>
+</div>
+<script>
+(function(){const t=new Date();t.setHours(0,0,0,0);
+document.querySelectorAll('[data-eff]').forEach(el=>{const d=new Date(el.dataset.eff+'T00:00:00');const n=Math.round((d-t)/864e5);
+if(n>0){el.textContent='시행 예정 D-'+n;el.className='st soon'}else{el.textContent='시행 중';el.className='st on'}});})();
+</script>
+<script>
+(function(){const q=document.getElementById('q');if(!q)return;q.addEventListener('input',()=>{const v=q.value.trim().toLowerCase();
+document.querySelectorAll('tr[data-q]').forEach(tr=>{tr.classList.toggle('hide',v&&!tr.dataset.q.toLowerCase().includes(v))})})})();
+</script>
+</body>
+</html>
