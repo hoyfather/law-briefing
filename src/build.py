@@ -36,6 +36,18 @@ if(n>0){el.textContent='시행 예정 D-'+n;el.className='st soon'}else{el.textC
 </script>'''
 
 
+# ---------------------------------------------------------------- 보기 도구 (src/viewer.js)
+VIEWER_CONTROLS = ('<span class="vz" role="group" aria-label="보기 배율">'
+                   '<button data-vz="out" title="축소 (-)">−</button><span id="vz-pct">100%</span>'
+                   '<button data-vz="in" title="확대 (+)">+</button><button data-vz="100" title="100% (0)">원래 크기</button>'
+                   '<button data-vz="width">폭 맞춤</button><button data-vz="page">쪽 맞춤</button></span>')
+VIEWER_CSS = ('.vz{display:inline-flex;align-items:center;gap:4px}'
+              '.vz button{min-width:34px}'
+              '.vz button.on{background:#16181d;color:#fff;border-color:#16181d}'
+              '#vz-pct{min-width:46px;text-align:center;font-variant-numeric:tabular-nums}'
+              '@media (max-width:560px){.bar{gap:4px;padding:6px}.bar a,.bar button{padding:4px 8px;font-size:12px}'
+              '.vz button{min-width:28px}.bar .t,.bar .sp,.bar .prt,.bar>span:not(.vz),.vz button[data-vz="100"]{display:none}}')
+
 # ---------------------------------------------------------------- 호별 페이지
 ISSUE_HEAD = '''<!DOCTYPE html>
 <html lang="ko">
@@ -46,23 +58,23 @@ ISSUE_HEAD = '''<!DOCTYPE html>
 <style>
 {fontface}
 html,body{{margin:0;background:#e4e6ea}}
-.bar{{font-family:'CJ ONLYONE','Malgun Gothic',sans-serif;max-width:794px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:14px 10px 0;font-size:13px}}
+.bar{{position:sticky;top:0;z-index:5;font-family:'CJ ONLYONE','Malgun Gothic',sans-serif;display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:center;padding:8px 10px;font-size:13px;background:rgba(228,230,234,.94);backdrop-filter:blur(4px);border-bottom:1px solid #d3d7dd}}
+{viewer_css}
 .bar a,.bar button{{font:inherit;color:#16181d;text-decoration:none;background:#fff;border:1px solid #c9ced6;border-radius:6px;padding:6px 11px;cursor:pointer}}
 .bar a.dis{{opacity:.35;pointer-events:none}}
-.bar .sp{{flex:1}}
+.bar .sp{{width:14px}}
 .bar .pre{{background:#fff3df;border-color:#f0c98a;color:#8a5200;font-weight:700;border-radius:6px;padding:6px 11px}}
-.wrap{{display:flex;justify-content:center;padding:12px 0 28px}}
-.sheet{{box-shadow:0 2px 14px rgba(0,0,0,.18)}}
+.wrap{{padding:14px 12px 28px}}
+.sheet{{width:max-content;margin:0 auto;box-shadow:0 2px 14px rgba(0,0,0,.18)}}
 @page{{size:A4 portrait;margin:0}}
-@media print{{html,body{{background:#fff}}.bar{{display:none}}.wrap{{padding:0}}.sheet{{box-shadow:none;zoom:1!important}}}}
+@media print{{html,body{{background:#fff}}.bar{{display:none}}.wrap{{padding:0}}.sheet{{box-shadow:none;margin:0;zoom:1!important}}}}
 </style>
 </head>
 <body>
 '''
 ISSUE_TAIL = '''</div></div>
-<script>
-(function(){const sh=document.getElementById('sheet');function fit(){const z=Math.min(1,(innerWidth-16)/794);sh.style.zoom=z<1?String(z):'';}addEventListener('resize',fit);addEventListener('beforeprint',()=>{sh.style.zoom=''});addEventListener('afterprint',fit);fit();})();
-</script>
+<script>window.VIEWER={key:'issue',w:794,h:1123,pages:'#sheet'};</script>
+<script src="../viewer.js"></script>
 </body>
 </html>
 '''
@@ -73,10 +85,10 @@ def issue_page(it, prev, nxt, preview):
     frag = frag.replace('{IMG}', '../img')
     title = f"건축법령 월간 브리핑 {it['vol']} · {month_label(it['month'])}"
     link = lambda x, label: (f'<a href="{x["month"]}.html">{label}</a>' if x else f'<a class="dis">{label}</a>')
-    bar = ('<div class="bar"><a href="../index.html">← 발행 목록</a>' + link(prev, '‹ 이전 호') + link(nxt, '다음 호 ›') +
-           '<span class="sp"></span>' +
-           '<button onclick="print()">인쇄 · PDF 저장</button></div>\n')
-    return (ISSUE_HEAD.format(title=E(title), fontface=FONTFACE.format(F='../fonts')) + bar +
+    bar = ('<div class="bar"><a href="../index.html">← <span class="t">발행 </span>목록</a>' + link(prev, '‹<span class="t"> 이전 호</span>') + link(nxt, '<span class="t">다음 호 </span>›') +
+           '<span class="sp"></span>' + VIEWER_CONTROLS + '<span class="sp"></span>' +
+           '<button class="prt" onclick="print()">인쇄 · PDF 저장</button></div>\n')
+    return (ISSUE_HEAD.format(title=E(title), fontface=FONTFACE.format(F='../fonts'), viewer_css=VIEWER_CSS) + bar +
             '<div class="wrap"><div class="sheet" id="sheet">\n<!-- ISSUE:BEGIN -->\n' + frag.strip() +
             '\n<!-- ISSUE:END -->\n' + ISSUE_TAIL)
 
@@ -228,6 +240,7 @@ def build(kind):
     os.makedirs(os.path.join(out, 'issues'))
     shutil.copytree(os.path.join(ROOT, 'fonts'), os.path.join(out, 'fonts'))
     shutil.copytree(os.path.join(ROOT, 'img'), os.path.join(out, 'img'))
+    shutil.copy(os.path.join(ROOT, 'src', 'viewer.js'), os.path.join(out, 'viewer.js'))
     # hidden: 준비본을 미리보기에서도 숨김 (발행되면 무시)
     issues = sorted([i for i in DATA['issues'] if (i['status'] == '발행') or (preview and not i.get('hidden'))], key=lambda i: i['month'])
     for n, it in enumerate(issues):
@@ -237,7 +250,9 @@ def build(kind):
     annuals = sorted(DATA.get('annual', []), key=lambda a: a['year'])
     os.makedirs(os.path.join(out, 'annual'), exist_ok=True)
     for an in annuals:
-        shutil.copy(os.path.join(ROOT, 'src', an['src']), os.path.join(out, an['file']))
+        h = open(os.path.join(ROOT, 'src', an['src']), encoding='utf-8').read()
+        h = h.replace('<!--VIEWER_CONTROLS-->', VIEWER_CONTROLS).replace('/*VIEWER_CSS*/', VIEWER_CSS)
+        open(os.path.join(out, an['file']), 'w', encoding='utf-8').write(h)
     open(os.path.join(out, 'index.html'), 'w', encoding='utf-8').write(cover(issues, preview, DATA['last_checked'], annuals))
     open(os.path.join(out, 'robots.txt'), 'w').write('User-agent: *\nDisallow: /\n')
     return out, len(issues)
