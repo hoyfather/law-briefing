@@ -2,7 +2,7 @@
 
 issues.json(발행 기록)과 src/<YYYY-MM>.frag.html(호별 A4 본문)을 읽어
   site/         : 사내 공개 사이트 (status '발행' 호만, Netlify 게시 폴더)
-  dist/preview/ : 확인용 미리보기 (준비본 포함, '게시 전' 표시, 저장소에 올리지 않음)
+  dist/preview/ : 확인용 미리보기 (준비본 포함, 저장소에 올리지 않음)
 를 만든다. 사용: python3 src/build.py
 """
 import json, os, shutil, html
@@ -75,7 +75,6 @@ def issue_page(it, prev, nxt, preview):
     link = lambda x, label: (f'<a href="{x["month"]}.html">{label}</a>' if x else f'<a class="dis">{label}</a>')
     bar = ('<div class="bar"><a href="../index.html">← 발행 목록</a>' + link(prev, '‹ 이전 호') + link(nxt, '다음 호 ›') +
            '<span class="sp"></span>' +
-           ('<span class="pre">게시 전 미리보기</span>' if preview and it['status'] != '발행' else '') +
            '<button onclick="print()">인쇄 · PDF 저장</button></div>\n')
     return (ISSUE_HEAD.format(title=E(title), fontface=FONTFACE.format(F='../fonts')) + bar +
             '<div class="wrap"><div class="sheet" id="sheet">\n<!-- ISSUE:BEGIN -->\n' + frag.strip() +
@@ -144,10 +143,10 @@ footer{margin-top:18px;font-size:13px;color:var(--sub);line-height:1.6}
 '''
 
 
-def cover(issues, preview, last_checked):
+def cover(issues, preview, last_checked, annuals):
     rows = []
     for it in reversed(issues):  # 최신 호가 맨 위
-        pre = '<span class="pre">게시 전</span>' if preview and it['status'] != '발행' else ''
+        pre = ''
         search = ' '.join([it['vol'], month_label(it['month']), it['short'], it['summary'], it['law_short'], it.get('law', ''), *it.get('tags', [])])
         rows.append(
             f'<tr data-q="{E(search)}">'
@@ -160,11 +159,25 @@ def cover(issues, preview, last_checked):
     latest_html = ''
     if latest:
         latest_html = (f'<div class="latest"><div style="flex:1"><div class="k">최신호 · {E(latest["vol"])} · {E(month_label(latest["month"]))}'
-                       f'{" · 게시 전" if preview and latest["status"] != "발행" else ""}</div>'
+                       '</div>'
                        f'<div class="h">{E(latest["title"])}</div><div class="s">{E(latest["summary"])}</div></div>'
                        f'<a class="go" href="issues/{latest["month"]}.html">최신호 보기</a></div>')
+    if not latest and annuals:
+        an = annuals[-1]
+        latest_html = (f'<div class="latest"><div style="flex:1"><div class="k">연간 종합 · {an["year"]}년 · A4 가로 {an["pages"]}쪽</div>'
+                       f'<div class="h">{E(an["title"])}</div><div class="s">{E(an["summary"])}</div></div>'
+                       f'<a class="go" href="{an["file"]}">종합본 보기</a></div>')
+    arows = ''.join(
+        f'<tr data-q="{E(an["title"] + " " + an["summary"])}">'
+        f'<td class="vol">{an["year"]}년<span>연간 종합</span></td>'
+        f'<td class="topic"><a href="{an["file"]}">{E(an["title"])}</a><div>{E(an["summary"])}</div></td>'
+        f'<td class="law">{E(an["scope"])}</td>'
+        f'<td class="eff">{kdate(an["basis_date"])}</td>'
+        f'<td class="go"><a href="{an["file"]}">보기</a></td></tr>' for an in reversed(annuals))
+    annual_html = ('<div class="tools"><h2>연간 종합</h2></div><table><thead><tr><th>연도</th><th>제목 · 요약</th><th>범위</th><th>기준일</th><th class="go"></th></tr></thead><tbody>'
+                   + arows + '</tbody></table>') if annuals else ''
     table = ('<table><thead><tr><th>호</th><th>주제 · 요약</th><th>근거</th><th>시행일</th><th class="go"></th></tr></thead><tbody>'
-             + ''.join(rows) + '</tbody></table>') if rows else '<div class="empty">아직 게시된 호가 없습니다. 2027년 1월 말 첫 호가 게시됩니다.</div>'
+             + ''.join(rows) + '</tbody></table>') if rows else '<div class="empty">월간 호는 2027년 1월 말부터 매월 게시됩니다.</div>'
     title = '건축법령 월간 브리핑' + (' (미리보기)' if preview else '')
     return f'''<!DOCTYPE html>
 <html lang="ko">
@@ -192,6 +205,7 @@ def cover(issues, preview, last_checked):
     <button onclick="print()">갑지 인쇄</button>
   </div>
   {table}
+  {annual_html}
   <footer>
     출처 : 국가법령정보센터(law.go.kr) 원문 · 제 · 개정문 대조. 마지막 법령 점검 : {kdate(last_checked)}<br>
     본 자료는 요약 참고자료이며, 적용 전 국가법령정보센터 원문을 확인하십시오. 문의 : 기술팀
@@ -219,7 +233,11 @@ def build(kind):
         prev = issues[n - 1] if n > 0 else None
         nxt = issues[n + 1] if n + 1 < len(issues) else None
         open(os.path.join(out, 'issues', it['month'] + '.html'), 'w', encoding='utf-8').write(issue_page(it, prev, nxt, preview))
-    open(os.path.join(out, 'index.html'), 'w', encoding='utf-8').write(cover(issues, preview, DATA['last_checked']))
+    annuals = sorted(DATA.get('annual', []), key=lambda a: a['year'])
+    os.makedirs(os.path.join(out, 'annual'), exist_ok=True)
+    for an in annuals:
+        shutil.copy(os.path.join(ROOT, 'src', an['src']), os.path.join(out, an['file']))
+    open(os.path.join(out, 'index.html'), 'w', encoding='utf-8').write(cover(issues, preview, DATA['last_checked'], annuals))
     open(os.path.join(out, 'robots.txt'), 'w').write('User-agent: *\nDisallow: /\n')
     return out, len(issues)
 

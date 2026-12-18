@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026년 건축법령 주요 개정사항</title>
+<meta name="claude:search" content="A4 가로 13쪽 사내 게시자료. 국가법령정보센터 건축법 법령체계도의 법령 9종 · 행정규칙 35종을 전수 확인한 2026년 공포 · 시행 개정사항(법률 3 · 대통령령 6 · 부령 3 · 고시 7), 시행중 · 시행예정 일자, 직전판 원문 대조.">
+<style>
+@font-face{font-family:'CJ ONLYONE';src:url('../fonts/cj-onlyone-400.woff') format('woff');font-weight:400;font-display:swap}
+@font-face{font-family:'CJ ONLYONE';src:url('../fonts/cj-onlyone-500.woff') format('woff');font-weight:500;font-display:swap}
+@font-face{font-family:'CJ ONLYONE';src:url('../fonts/cj-onlyone-700.woff') format('woff');font-weight:700;font-display:swap}
+@font-face{font-family:'CJ ONLYONE';src:url('../fonts/cj-onlyone-800.woff') format('woff');font-weight:800;font-display:swap}
+:root{
+  color-scheme:light;
+  --bg:#f4f5f7;--surface:#fff;--sunk:#f1f2f4;--ink:#16181d;--ink2:#3a3f47;--muted:#737a85;--faint:#a3a9b2;--line:#e4e7eb;--line2:#eef0f3;
+  --accent:#0b62d6;--accent-soft:#eaf2fe;--black:#16181d;
+  --warn:#b86e00;--warn-bg:#fff3df;--bad:#e5483e;--bad-bg:#fdecea;--check:#c26a00;
+  --font:'CJ ONLYONE','Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif;
+}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:#dcdfe3}
+body{font-family:var(--font);color:var(--ink);font-size:9pt;line-height:1.5;-webkit-font-smoothing:antialiased;font-variant-numeric:tabular-nums;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.bar{position:sticky;top:0;z-index:5;display:flex;gap:12px;align-items:center;justify-content:center;flex-wrap:wrap;padding:8px;font-size:13px;color:var(--ink2);background:rgba(220,223,227,.92);backdrop-filter:blur(4px)}
+.bar a,.bar button{font:inherit;color:#16181d;text-decoration:none;background:#fff;border:1px solid #c9ced6;border-radius:6px;padding:5px 11px;cursor:pointer}
+.tabs a{text-decoration:none;color:inherit}
+section.page{scroll-margin-top:52px}
+.sheet{padding:20px 0 40px;display:flex;flex-direction:column;align-items:center;gap:22px}
+
+/* ── A4 가로 페이지 = 업무 화면 1장 ── */
+.page{width:297mm;height:210mm;background:var(--bg);display:flex;flex-direction:column;overflow:hidden;box-shadow:0 2px 14px rgba(0,0,0,.16)}
+.top{flex:0 0 auto;height:15mm;background:var(--surface);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:4mm;padding:0 9mm}
+.brand b{display:block;font-size:12.5pt;font-weight:800;color:var(--accent);letter-spacing:-.02em;line-height:1.2}
+.brand span{display:block;font-size:7pt;color:var(--muted)}
+.tabs{display:flex;gap:1.2mm;margin-left:3mm}
+.tabs span{background:var(--sunk);border-radius:999px;padding:1mm 2.8mm;font-size:7.6pt;color:var(--ink2);white-space:nowrap}
+.tabs span.on{background:var(--black);color:#fff;font-weight:700}
+.top .r{margin-left:auto;text-align:right;font-size:7.6pt;color:var(--muted);line-height:1.35}
+.top .r b{color:var(--ink);font-weight:700}
+.content{flex:1;padding:4.5mm 9mm 3mm;display:flex;flex-direction:column;gap:3mm;min-height:0}
+.foot{flex:0 0 auto;height:8.5mm;display:flex;align-items:center;gap:3mm;padding:0 9mm;border-top:1px solid var(--line);background:var(--surface);font-size:7pt;color:var(--muted)}
+.foot img{height:5.2mm;margin-left:auto}
+.foot .pn{font-weight:700;color:var(--ink2);font-size:8pt}
+
+.ph{display:flex;align-items:baseline;gap:3mm;flex-wrap:wrap}
+h1{margin:0;font-size:15pt;font-weight:800;letter-spacing:-.02em;line-height:1.25}
+.cat{font-size:8pt;font-weight:700;color:var(--accent);background:var(--accent-soft);border-radius:999px;padding:.6mm 3mm;white-space:nowrap}
+.sub{color:var(--muted);font-size:8.4pt}
+.ph .total{margin-left:auto;color:var(--muted);font-size:8.4pt}
+.ph .total b{color:var(--ink)}
+
+.card{background:var(--surface);border:1px solid var(--line);border-radius:3mm;overflow:hidden}
+.ch{display:flex;align-items:center;gap:2mm;padding:2.3mm 4mm;border-bottom:1px solid var(--line);font-size:10pt;font-weight:700}
+.ch small{color:var(--muted);font-weight:500;font-size:7.8pt}
+.ch .rt{margin-left:auto;display:flex;gap:1.5mm;align-items:center;font-weight:500}
+.cb{padding:2.6mm 4mm}
+
+.kpis{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:2.4mm}
+.kpi{background:var(--surface);border:1px solid var(--line);border-radius:2mm;padding:2mm 3.5mm;display:flex;align-items:baseline;justify-content:space-between;gap:2mm}
+.kpi .k{font-size:8pt;color:var(--muted);white-space:nowrap}
+.kpi .v{font-size:15pt;font-weight:800;letter-spacing:-.02em;line-height:1.2}
+.kpi .v small{font-size:7.6pt;font-weight:500;color:var(--muted);margin-left:.6mm}
+.kpi.ok .v{color:var(--accent)}.kpi.warn .v{color:var(--warn)}
+
+.st{display:inline-block;border-radius:999px;padding:.25mm 2.2mm;font-size:7.4pt;font-weight:700;white-space:nowrap;line-height:1.5}
+.st.on{color:var(--accent);background:var(--accent-soft)}
+.st.next{color:var(--warn);background:var(--warn-bg)}
+.st.pre{color:var(--ink2);background:#eceff3}
+.st.chk{color:var(--bad);background:var(--bad-bg)}
+.a{color:var(--accent);font-weight:700}
+.w{color:var(--warn);font-weight:700}
+.k{font-weight:700}
+.m{color:var(--muted)}
+.unc{color:var(--check)}
+.tag{display:inline-block;font-size:7pt;padding:0 1.6mm;border-radius:999px;background:var(--sunk);color:var(--ink2);margin-right:.8mm;white-space:nowrap;line-height:1.6}
+
+table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:8.3pt;line-height:1.42}
+th{background:var(--sunk);color:var(--ink2);font-weight:700;text-align:left;padding:1.4mm 2.2mm;font-size:7.8pt;border-bottom:1px solid var(--line)}
+td{padding:1.5mm 2.2mm;border-bottom:1px solid var(--line2);vertical-align:middle;word-break:keep-all;overflow-wrap:anywhere}
+tr:last-child td{border-bottom:0}
+td.c,th.c{text-align:center}
+td.law{font-weight:700}
+td .no{display:block;font-weight:400;font-size:7.3pt;color:var(--muted)}
+.nw{white-space:nowrap}
+
+ul.b{margin:0;padding:0;list-style:none;display:grid;gap:1.2mm;font-size:8.6pt;line-height:1.5}
+ul.b li{position:relative;padding-left:3.4mm}
+ul.b li::before{content:"";position:absolute;left:.4mm;top:1.95mm;width:1.2mm;height:1.2mm;border-radius:50%;background:var(--faint)}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:3mm}
+
+/* 일정 리스트 */
+.sched{display:grid}
+.sched .row{display:grid;grid-template-columns:24mm minmax(0,1fr);gap:3mm;align-items:center;padding:1.55mm 0;border-bottom:1px solid var(--line2)}
+.sched .row:last-child{border-bottom:0}
+.sched .d{font-weight:800;font-size:9pt}
+.sched.on .d{color:var(--accent)}.sched.next .d{color:var(--warn)}
+.sched .t{font-size:8.4pt;line-height:1.4}
+.sched .t .m{font-size:7.6pt}
+
+/* 타임라인 */
+.tl{position:relative;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));padding:1mm 0 0}
+.tl::before{content:"";position:absolute;left:10%;right:10%;top:3.6mm;height:.5mm;background:var(--line)}
+.tl .n{position:relative;text-align:center;padding-top:8mm;font-size:8pt;line-height:1.4;color:var(--ink2)}
+.tl .n::before{content:"";position:absolute;left:50%;top:1.6mm;width:4.4mm;height:4.4mm;margin-left:-2.2mm;border-radius:50%;background:#fff;border:.6mm solid var(--warn)}
+.tl .n.on::before{background:var(--accent);border-color:var(--accent)}
+.tl .n b{display:block;font-size:9.5pt;font-weight:800;color:var(--warn)}
+.tl .n.on b{color:var(--accent)}
+
+.note{font-size:7.8pt;color:var(--muted);line-height:1.5}
+.note b{color:var(--warn);font-weight:700}
+ol.srcs{margin:0;padding-left:4.5mm;display:grid;gap:.7mm;font-size:8pt;color:var(--ink2)}
+ol.srcs a{color:var(--accent);text-decoration:none;word-break:break-all}
+
+/* 표지 */
+.hero{display:flex;align-items:flex-end;gap:6mm}
+.hero h1{font-size:22pt}
+.hero .sub{font-size:9pt;margin-top:1mm}
+.hero img{height:9mm;margin-left:auto;margin-bottom:1mm}
+
+@page{size:A4 landscape;margin:0}
+@media print{
+  html,body{background:#fff}
+  .bar{display:none}
+  .sheet{padding:0;gap:0;zoom:1!important}
+  .page{box-shadow:none;break-after:page}
+  .page:last-child{break-after:auto}
+}
+
+body{word-break:keep-all;overflow-wrap:break-word}
+li,td,th,.t,.sub,.note,.cb,p{text-wrap:pretty}
+.ln{display:block}
+.ln+.ln{margin-top:.6mm}
+ol.n{margin:0;padding:0 0 0 4.2mm;display:grid;gap:.5mm}
+ol.n li{padding-left:.6mm}
+ol.n.c{list-style:none;padding-left:0}
+ol.n.c li{padding-left:4.4mm;position:relative}
+ol.n.c li .k0{position:absolute;left:0;font-weight:700;color:var(--ink2)}
+.ins{background:var(--accent-soft);color:var(--accent);font-weight:700;border-radius:.6mm;padding:0 .6mm}
+.del{color:var(--muted);text-decoration:line-through}
+.quote{display:block;border-left:.7mm solid var(--line);padding:.4mm 0 .4mm 2.2mm;color:var(--ink2)}
+.content>*{flex-shrink:0}
+.ln.kv{display:grid;grid-template-columns:16mm minmax(0,1fr);align-items:baseline}
+.lbl{display:inline-block;min-width:15mm;margin-right:1mm;font-size:7.2pt;font-weight:700;color:var(--muted)}
+
+table.tight{font-size:7.9pt;line-height:1.34}
+table.tight td{padding:1.05mm 2mm}
+table.tight th{padding:1.1mm 2mm}
+.lst{display:grid;gap:1.6mm;font-size:8pt;line-height:1.5;color:var(--ink2)}
+
+.lawtag{display:inline-block;font-size:6.6pt;font-weight:700;border-radius:.8mm;padding:0 1.1mm;margin-right:1.2mm;line-height:1.55;vertical-align:.2mm}
+.lawtag.b{color:#3a3f47;background:#eceff3}.lawtag.f{color:#0f7a55;background:#e3f5ec}.lawtag.p{color:#7a4bd0;background:#f0eafd}
+.ch small .lawtag{margin:0 0 0 .8mm}
+.sched.cmp .row{padding:1.05mm 0;grid-template-columns:19mm minmax(0,1fr)}
+.sched.cmp .t{font-size:8pt;line-height:1.35}
+.sched.cmp .d{font-size:8.4pt}
+.tabs{gap:.9mm}.tabs span{padding:1mm 2.1mm;font-size:7.2pt}
+.brand b,.top .r{white-space:nowrap}
+.tabs{margin-left:2mm}
+</style>
+</head>
+<body>
+<div class="bar"><a href="../index.html">← 발행 목록</a><span>2026년 종합 · A4 가로 13쪽 · 기준일 2026. 12. 14. · 위쪽 탭을 누르면 해당 쪽으로 이동</span><button onclick="print()">인쇄 · PDF 저장</button></div>
+<div class="sheet" id="sheet"></div>
+
+<template id="tpl-top">
+  <div class="top">
+    <div class="brand"><b>건축법령 개정 2026</b><span>기술팀 · 사내 공유</span></div>
+    <div class="tabs"></div>
+    <div class="r">기준일 <b>2026. 12. 14.</b><br>건축법 · 편의법 · 주차장법 체계도</div>
+  </div>
+</template>
+
+<!-- 1. 요약 -->
+<section class="page" data-src="출처 : 국가법령정보센터 「건축법」 법령체계도 · 각 법령 · 행정규칙 연혁 및 원문 (13쪽)">
+  <div class="content">
+    <div class="hero">
+      <div>
+        <div class="ph"><h1>2026년 건축법령 주요 개정사항</h1><span class="cat">현장 · 본사 공유</span></div>
+        <div class="sub">「건축법」 · 「장애인등편의법」 · 「주차장법」 법령체계도의 법령 · 행정규칙 중 2026년 공포 · 시행 개정의 현장 · 본사 관련 사항</div>
+      </div>
+      <img src="../img/logo.png" alt="CJ대한통운 건설부문">
+    </div>
+    <div class="kpis">
+      <div class="kpi"><span class="k">법률</span><span class="v">7<small>건</small></span></div>
+      <div class="kpi"><span class="k">대통령령</span><span class="v">9<small>건</small></span></div>
+      <div class="kpi"><span class="k">부령</span><span class="v">7<small>건</small></span></div>
+      <div class="kpi"><span class="k">고시</span><span class="v">9<small>건</small></span></div>
+      <div class="kpi ok"><span class="k">2026년 시행일</span><span class="v">21<small>개 일자</small></span></div>
+      <div class="kpi warn"><span class="k">시행 예정일</span><span class="v">6<small>개 일자</small></span></div>
+    </div>
+    <div class="grid2">
+      <div class="card">
+        <div class="ch">2026년 시행 <span class="st on">시행중</span><small class="rt">시행일 순 · 21개 일자 · <span class="lawtag b">건축</span><span class="lawtag f">편의</span><span class="lawtag p">주차</span></small></div>
+        <div class="cb sched on cmp">
+          <div class="row"><span class="d">1. 22.</span><span class="t"><span class="lawtag b">건축</span>실내건축 기준 — 복층 칸막이 <span class="k">하층부 1.7m 높이 제한 제외</span></span></div>
+          <div class="row"><span class="d">2. 27.</span><span class="t"><span class="lawtag b">건축</span>생활숙박시설 사용승인 검사, 가설건축물 축조신고 서류, 설계자 감리 지정 요건</span></div>
+          <div class="row"><span class="d">3. 31.</span><span class="t"><span class="lawtag p">주차</span><span class="k">기계식주차장 대상 차량 제원 · 출입구 · 주차단위구획 상향</span></span></div>
+          <div class="row"><span class="d">4. 24.</span><span class="t"><span class="lawtag b">건축</span>건축물 안전영향평가 세부기준 — 별표 개정</span></div>
+          <div class="row"><span class="d">6. 3.</span><span class="t"><span class="lawtag p">주차</span>부설주차장 기계식 비율 조례 제한 근거 삭제</span></div>
+          <div class="row"><span class="d">7. 1.</span><span class="t"><span class="lawtag p">주차</span>기계식 안전기준 — <span class="k">자동이송주차장치(주차로봇)</span> 종류 · 안전장치 신설</span></div>
+          <div class="row"><span class="d">7. 2.</span><span class="t"><span class="lawtag f">편의</span>장례식장 빈소 휴대용 경사로 비치</span></div>
+          <div class="row"><span class="d">7. 27.</span><span class="t"><span class="lawtag p">주차</span>자동이송주차장치 기계식주차장 설치기준(전면공지 · 차로 · 출입구)</span></div>
+          <div class="row"><span class="d">7. 28.</span><span class="t"><span class="lawtag b">건축</span>산지 인접 변전소 조경 의무 예외</span></div>
+          <div class="row"><span class="d">8. 24.</span><span class="t"><span class="lawtag b">건축</span><span class="k">데이터센터 승용승강기 산정 시 서버실 · 전산실 면적 제외</span></span></div>
+          <div class="row"><span class="d">8. 28.</span><span class="t"><span class="lawtag p">주차</span>출입구 주차 · 장기주차 금지, <span class="k">소형 오피스텔 전환 시 부설주차장 면제 근거</span></span></div>
+          <div class="row"><span class="d">10. 6.</span><span class="t"><span class="lawtag b">건축</span><span class="k">복합 방화셔터 시 별도 방화문 규정 미적용</span>, 반도체공장 수직통로 예외</span></div>
+          <div class="row"><span class="d">11. 10.</span><span class="t"><span class="lawtag f">편의</span>노인의료복지시설 · 경로당 영유아용 거치대 설치 예외</span></div>
+          <div class="row"><span class="d">11. 12.</span><span class="t"><span class="lawtag b">건축</span><span class="k">일조 이격거리 10~17m 부분 완화</span> · <span class="lawtag f">편의</span>보청기기 보조장비 비치</span></div>
+          <div class="row"><span class="d">11. 20.</span><span class="t"><span class="lawtag b">건축</span>엔지니어링사업대가 — 발주청 대가 산출 내역 공개</span></div>
+          <div class="row"><span class="d">11. 30.</span><span class="t"><span class="lawtag b">건축</span>설계도서 작성기준 — 대한건축사협회 지침 2종 근거</span></div>
+          <div class="row"><span class="d">정비 5일</span><span class="t">1. 2. · 3. 24. · 6. 16. · 7. 8. · 9. 18. — 부처명 · 법령명 · 절차 정비 <span class="m">(기준 변경 없음)</span></span></div>
+        </div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:3mm">
+        <div class="card">
+          <div class="ch">시행 예정 <span class="st next">시행예정</span><small class="rt">공포 확정분 · 6개 일자</small></div>
+          <div class="cb sched next cmp">
+            <div class="row"><span class="d">2027. 2. 12.</span><span class="t"><span class="k">건축법 원칙 시행 — 위반건축물 제재 강화 · 사용승인 후 사후관리</span><span class="ln m">실태조사 연 1회 의무 · 이행강제금 50~100% 가중 및 반복 부과 의무 · 설계자도 벌칙 대상 · 시정 비용 구상권 · 단독주택 등 유지관리 조사 (5쪽)</span></span></div>
+            <div class="row"><span class="d">2027. 4. 7.</span><span class="t"><span class="k">위험물 저장 · 처리시설 외벽 마감은 불연재료만</span><span class="ln m">시행 이후 허가 · 신고 신청분부터</span></span></div>
+            <div class="row"><span class="d">2027. 5. 27.</span><span class="t"><span class="k">편의시설 모니터링 신설</span><span class="ln m">설치기준 미충족 · 훼손 시 보수 · 개선 · 원상회복 명령 가능 (10쪽)</span></span></div>
+            <div class="row"><span class="d">2027. 8. 12.</span><span class="t"><span class="k">내화채움구조 등 품질인정자재 설치 · 공사감리</span><span class="ln m">시행 이후 공사감리자 지정분부터</span></span></div>
+            <div class="row"><span class="d">2027. 9. 9.</span><span class="t">건축법 — 결합건축 조항의 '빈집' 용어 정비 <span class="m">(타법개정)</span></span></div>
+            <div class="row"><span class="d">2028. 8. 12.</span><span class="t"><span class="k">지하주차장 내부 마감 불연재료 · 지하 배관설비 마감재 기준</span><span class="ln m">시행 이후 허가 신청 · 신고분부터</span></span></div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="ch">검토 시 유의사항</div>
+          <div class="cb grid2">
+            <div><div class="tag">현장</div>
+              <ul class="b" style="margin-top:1.4mm">
+                <li>복합 방화셔터 설치 시 3m 이내 별도 방화문 규정 미적용 — 시행 전 허가분에도 적용 가능</li>
+                <li>가설건축물 축조신고 첨부서류가 시행규칙에 명시됨</li>
+                <li>품질인정자재 설치 · 감리 규정은 <span class="nw">2027. 8. 12.</span> 이후 감리자 지정분부터</li>
+              </ul></div>
+            <div><div class="tag">본사</div>
+              <ul class="b" style="margin-top:1.4mm">
+                <li>지하층 마감 · 배관설비 마감재 기준은 <span class="nw">2028. 8. 12.</span> 이후 허가 신청분부터</li>
+                <li>기계식주차장 제원 상향(<span class="nw">3. 31.</span>)은 시행 전 허가 · 신청분에 종전 규정 적용</li>
+                <li>데이터센터 · 반도체공장 관련 완화 규정 신설</li>
+              </ul></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 2. 총괄 -->
+<section class="page" data-src="출처 : 국가법령정보센터 법령체계도 · 각 법령 연혁(시행일 법령 목록) (13쪽)">
+  <div class="content">
+    <div class="ph"><h1>개정 현황 총괄</h1><span class="cat">법령 12건 · 고시 7건</span><span class="total">건축법 체계도 · 편의시설 · 주차장법은 <b>10~12쪽</b> · 연도 생략 날짜는 <b>2026년</b></span></div>
+    <div class="card">
+      <table class="tight">
+        <colgroup><col style="width:3.4%"><col style="width:6.4%"><col style="width:24%"><col style="width:9.6%"><col style="width:13.6%"><col><col style="width:5%"></colgroup>
+        <tr><th class="c">NO</th><th class="c">구분</th><th>법령 · 행정규칙</th><th class="c">공포(발령)</th><th class="c">시행</th><th>주요 내용</th><th class="c">쪽</th></tr>
+        <tr><td class="c">1</td><td class="c">법률</td><td class="law">건축법 <span class="m">제21035호</span></td><td class="c nw">2025. 8. 26.</td><td class="c nw"><span class="st on">2. 27.</span></td><td>생활숙박시설 허가 시 사용승인 요건 안내, 사용승인 검사에 분양계약 적합성 추가</td><td class="c">4</td></tr>
+        <tr><td class="c">2</td><td class="c">법률</td><td class="law">건축법 <span class="m">제21880호</span></td><td class="c nw">8. 11.</td><td class="c nw"><span class="st on">11. 12.</span> <span class="st next">~2028. 8. 12.</span></td><td>일조 이격거리 법률 규정, 지하주차장 · 지하 배관 마감, 품질인정자재 설치 · 감리, 위반건축물 제재</td><td class="c">4 · 5 · 7</td></tr>
+        <tr><td class="c">3</td><td class="c">법률</td><td class="law">건축법 <span class="m">제21901호 (타법개정)</span></td><td class="c nw">9. 8.</td><td class="c nw"><span class="st next">2027. 9. 9.</span></td><td>제77조의15 결합건축의 '빈집'을 '빈 건축물'로 용어 정비</td><td class="c">4</td></tr>
+        <tr><td class="c">4</td><td class="c">대통령령</td><td class="law">건축법 시행령 <span class="m">제35717호 (일부 조문)</span></td><td class="c nw">2025. 8. 26.</td><td class="c nw"><span class="st on">2. 27.</span></td><td>설계자를 공사감리자로 지정할 수 있는 건축사의 설계공모 실적 기간 10년 → 5년</td><td class="c">7</td></tr>
+        <tr><td class="c">5</td><td class="c">대통령령</td><td class="law">건축법 시행령 <span class="m">제36541호</span></td><td class="c nw">7. 28.</td><td class="c nw"><span class="st on">7. 28.</span></td><td>산지 인접 변전소 조경 의무 예외</td><td class="c">7</td></tr>
+        <tr><td class="c">6</td><td class="c">대통령령</td><td class="law">건축법 시행령 <span class="m">제36586 · 36587호 (타법개정)</span></td><td class="c nw">8. 18.</td><td class="c nw"><span class="st on">9. 18.</span></td><td>재생에너지법 · 수소법 제명 변경 반영 (제118 · 119조 인용 정비)</td><td class="c">7</td></tr>
+        <tr><td class="c">7</td><td class="c">대통령령</td><td class="law">건축법 시행령 <span class="m">제36746호</span></td><td class="c nw">10. 6.</td><td class="c nw"><span class="st on">10. 6.</span> <span class="st next">2027. 4. 7.</span></td><td>반도체공장 수직통로 방화구획 예외, 외벽 마감 대상에 위험물시설 호 신설</td><td class="c">3</td></tr>
+        <tr><td class="c">8</td><td class="c">대통령령</td><td class="law">건축법 시행령 <span class="m">제36817호</span></td><td class="c nw">11. 10.</td><td class="c nw"><span class="st on">11. 12.</span></td><td>일조 기준 법률 이관에 따른 정비, 다세대 · 다가구주택 규모 기준, 주민공동시설</td><td class="c">7</td></tr>
+        <tr><td class="c">9</td><td class="c">부령</td><td class="law">건축법 시행규칙 <span class="m">제1567호</span></td><td class="c nw">2. 27.</td><td class="c nw"><span class="st on">2. 27.</span></td><td>가설건축물 축조신고 첨부서류, 감리 첨부서류, 생활숙박시설 서류</td><td class="c">6</td></tr>
+        <tr><td class="c">10</td><td class="c">부령</td><td class="law">설비기준 규칙 <span class="m">제1614호</span></td><td class="c nw">8. 24.</td><td class="c nw"><span class="st on">8. 24.</span></td><td>데이터센터 승용승강기 산정, 공동주택 환기량 산정, 급수 배관 인용 정비</td><td class="c">6</td></tr>
+        <tr><td class="c">11</td><td class="c">부령</td><td class="law">피난 · 방화구조 기준 규칙 <span class="m">제1631호</span></td><td class="c nw">10. 6.</td><td class="c nw"><span class="st on">10. 6.</span> <span class="st next">2027. 4. 7.</span></td><td>복합 방화셔터, 위험물시설 외벽 불연재료, 신개발품 품질인정</td><td class="c">3</td></tr>
+        <tr><td class="c">12</td><td class="c">고시</td><td class="law">실내건축의 구조 · 시공방법 등에 관한 기준 <span class="m">제2026-38호</span></td><td class="c nw">1. 22.</td><td class="c nw"><span class="st on">1. 22.</span></td><td>복층 칸막이 구획 하층부 1.7m 높이 제한 제외</td><td class="c">8</td></tr>
+        <tr><td class="c">13</td><td class="c">고시</td><td class="law">건축물 안전영향평가 세부기준 <span class="m">제2026-211호</span></td><td class="c nw">4. 24.</td><td class="c nw"><span class="st on">4. 24.</span></td><td>본문 조문 변경 없음 · 별표 1 · 2 파일 개정</td><td class="c">8</td></tr>
+        <tr><td class="c">14</td><td class="c">고시</td><td class="law">방송 공동수신설비 설치기준 <span class="m">제2026-17호 (타법개정)</span></td><td class="c nw">6. 16.</td><td class="c nw"><span class="st on">6. 16.</span></td><td>소관기관 명칭 정비 (재검토기한 조문)</td><td class="c">9</td></tr>
+        <tr><td class="c">15</td><td class="c">고시</td><td class="law">에너지절약설계기준 · 품질인정 시험 · 검사 비용 <span class="m">제2026-360호 (타법개정)</span></td><td class="c nw">7. 8.</td><td class="c nw"><span class="st on">7. 8.</span></td><td>정부조직 개편에 따른 부처명 정비</td><td class="c">9</td></tr>
+        <tr><td class="c">16</td><td class="c">고시</td><td class="law">엔지니어링사업대가의 기준 <span class="m">산업통상부 제2026-124호</span></td><td class="c nw">11. 20.</td><td class="c nw"><span class="st on">11. 20.</span></td><td>제6장 신설 : 발주청의 대가 산출 내역서 작성 · 입찰공고 시 공개</td><td class="c">9</td></tr>
+        <tr><td class="c">17</td><td class="c">고시</td><td class="law">건축물의 설계도서 작성기준 <span class="m">제2026-669호</span></td><td class="c nw">11. 30.</td><td class="c nw"><span class="st on">11. 30.</span></td><td>대한건축사협회 전자설계도서 · 설계도서 품질확인 지침 근거 신설</td><td class="c">8</td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- 3. 방화구획 · 외벽 -->
+<section class="page" data-src="출처 : 국가법령정보센터 제 · 개정문 (lsiSeq 291033, 290833)">
+  <div class="content">
+    <div class="ph"><h1>방화구획 · 외벽 마감재료</h1><span class="cat">2026. 10. 6. 공포</span><span class="sub">피난방화규칙(국토교통부령 제1631호) · 건축법 시행령(대통령령 제36746호)</span></div>
+    <div class="card">
+      <div class="ch">개정 내용<span class="rt"><small>개정 전 → 개정 후</small></span></div>
+      <table>
+        <colgroup><col style="width:14%"><col style="width:13%"><col style="width:19%"><col><col style="width:19%"></colgroup>
+        <tr><th>항목</th><th>근거 조문</th><th>개정 전</th><th>개정 후</th><th>시행 · 적용</th></tr>
+        <tr><td class="law">자동방화셔터 주변 방화문</td><td>피난방화규칙<br>제14조②4호가목 단서</td><td>자동방화셔터는 피난이 가능한 방화문으로부터 3m 이내에 별도 설치</td><td><span class="a">복합 방화셔터</span>(피난을 위한 방화문이 설치된 자동방화셔터)를 설치하면 위 규정을 <span class="k">적용하지 않음</span></td><td><span class="st on">2026. 10. 6.</span><span class="ln">시행 전 허가 · 신고 · 용도변경 신청분에도 적용 (부칙 제2조)</span></td></tr>
+        <tr><td class="law">외벽 마감재료 대상 (시행령)</td><td>영 제61조②<br>5호 개정 · 6호 신설</td><td>—</td><td><span class="ln kv"><span class="lbl">제5호</span><span>공장, 창고시설, 자가난방 · 자가발전 등 목적의 위험물 저장시설, 자동차 관련 시설 용도 건축물</span></span><span class="ln kv"><span class="lbl">제6호</span><span>위험물 저장 및 처리 시설 용도 건축물 <span class="m">(신설)</span></span></span></td><td><span class="st next">2027. 4. 7.</span></td></tr>
+        <tr><td class="law">외벽 마감재료 기준 (규칙)</td><td>규칙 제24조⑥</td><td>불연재료 또는 준불연재료</td><td><span class="ln kv"><span class="lbl">1~3 · 5호</span><span>불연 또는 준불연재료. 화재 확산 방지구조 충족 시 난연재료 가능 <span class="m">(강판 · 심재 복합자재 제외)</span></span></span><span class="ln kv"><span class="lbl">제6호</span><span><span class="w">불연재료만 사용</span></span></span></td><td><span class="st next">2027. 4. 7.</span><span class="ln">시행일 이후 허가 · 신고 신청분부터 (부칙 제3조)</span></td></tr>
+        <tr><td class="law">반도체공장 설비배관 수직통로</td><td>영 제46조②9호 신설</td><td>층간 방화구획 (내화구조 바닥) 설치</td><td>아래 3요건을 <span class="a">모두 충족</span>하면 내화구조 바닥 미설치 가능
+          <ol class="n" style="margin-top:.6mm"><li>성능위주설계 평가단 검토 · 평가</li><li>스프링클러설비 설치</li><li>수직통로를 다른 부분과 방화구획</li></ol></td><td><span class="st on">2026. 10. 6.</span><span class="ln">시행 전 허가 · 신고 신청분에도 적용</span></td></tr>
+        <tr><td class="law">신개발품 · 규격 외 제품</td><td>규칙 제24조의7<br>제27조</td><td>건설연 자문위원회 심의 → 성능인정만</td><td>자문위원회 심의 대상을 <span class="k">품질인정</span>까지 확대 (인정기준을 별도로 정할 수 있음)</td><td><span class="st on">2026. 10. 6.</span></td></tr>
+      </table>
+    </div>
+    <div class="card"><div class="ch">검토 시 유의사항</div><div class="cb"><ul class="b">
+      <li>복합 방화셔터 규정은 부칙에 따라 <span class="k">시행 전 허가 · 신고 · 용도변경 신청 건축물에도 적용 가능</span>하며, 해당 제품은 복합 방화셔터로 품질인정을 받은 제품이어야 함</li>
+      <li>위험물 저장 및 처리 시설 용도 건축물의 외벽 마감재료는 <span class="w">2027. 4. 7. 이후 허가 · 신고 신청분</span>부터 불연재료만 해당</li>
+      <li>반도체공장 수직통로 방화구획 예외는 성능위주설계 평가단 검토 · 평가를 포함한 3요건을 모두 충족하는 경우에 한함</li>
+    </ul></div></div>
+  </div>
+</section>
+
+<!-- 4. 건축법 -->
+<section class="page" data-src="출처 : 국가법령정보센터 건축법 본문 · 부칙(법률 제21035 · 21880 · 21901호), 국회도서관 (13쪽)">
+  <div class="content">
+    <div class="ph"><h1>건축법 개정</h1><span class="cat">법률 제21035 · 21880 · 21901호</span></div>
+    <div class="card">
+      <div class="ch">법률 제21880호 시행 일정<small>2026. 8. 11. 공포 · 조문별 단계 시행</small><span class="rt"><span class="st on">시행</span><span class="st next">예정</span></span></div>
+      <div class="cb"><div class="tl">
+        <div class="n on"><b>2026. 8. 11.</b>공포</div>
+        <div class="n on"><b>2026. 11. 12.</b>정북방향 일조 이격거리<br>(제61조① · 7쪽)</div>
+        <div class="n"><b>2027. 2. 12.</b>원칙 시행<br>위반건축물 제재 · 사후관리</div>
+        <div class="n"><b>2027. 8. 12.</b>품질인정자재 설치 · 감리<br>(제52조의5)</div>
+        <div class="n"><b>2028. 8. 12.</b>지하주차장 · 지하 배관 마감<br>(제52조⑤⑥)</div>
+      </div></div>
+    </div>
+    <div class="card">
+      <div class="ch">조문별 내용</div>
+      <table>
+        <colgroup><col style="width:13%"><col><col style="width:12%"><col style="width:27%"></colgroup>
+        <tr><th>조문</th><th>내용</th><th class="c">시행</th><th>적용 대상 (부칙)</th></tr>
+        <tr><td class="k">제52조⑤</td><td>대통령령으로 정하는 용도 · 규모 건축물의 지하층 주차장 내부 <span class="w">마감재료와 단열재는 불연재료</span><span class="ln m">기준일 현재 해당 시행령 개정 없음</span></td><td class="c"><span class="st next">2028. 8. 12.</span></td><td>시행 후 최초로 건축허가를 신청하거나 건축신고하는 경우부터</td></tr>
+        <tr><td class="k">제52조⑥</td><td>지하층에 설치되거나 노출되는 <span class="w">배관 · 단열재 등 배관설비 마감재</span>는 국토교통부령으로 정하는 기준 충족 <span class="m">(대통령령 용도 · 규모는 화재 안전 사항 별도 규정 가능)</span><span class="ln m">기준일 현재 해당 국토교통부령 개정 없음</span></td><td class="c"><span class="st next">2028. 8. 12.</span></td><td>상동</td></tr>
+        <tr><td class="k">제52조의5</td><td><span class="w">내화채움구조 등 품질인정자재의 설치 및 공사감리</span>에 필요한 사항을 대통령령으로 정함<span class="ln m">기준일 현재 해당 시행령 개정 없음</span></td><td class="c"><span class="st next">2027. 8. 12.</span></td><td>시행 후 최초로 공사감리자를 지정하는 경우부터</td></tr>
+        <tr><td class="k">제22조의2 · 제79 ~ 80조의3 · 벌칙</td><td>사용승인 건축물 사후관리 신설, 위반건축물 실태조사 · 이행강제금 · 벌칙 강화 <span class="m">(5쪽 상세)</span></td><td class="c"><span class="st next">2027. 2. 12.</span></td><td>시행 전 시정명령분은 이행강제금 개정규정 미적용 (부칙 제5조)</td></tr>
+        <tr><td class="k">제61조①</td><td>정북방향 일조 이격거리를 법률에 직접 규정하고 10~17m 부분 완화 <span class="m">(7쪽 대조표)</span></td><td class="c"><span class="st on">2026. 11. 12.</span></td><td>시행 후 허가 신청 · 신고분부터 <span class="m">(건축위원회 심의 신청 포함)</span></td></tr>
+      </table>
+    </div>
+    <div class="card">
+      <div class="ch">법률 제21035호 · 제21901호</div>
+      <table>
+        <colgroup><col style="width:13%"><col><col style="width:12%"><col style="width:27%"></colgroup>
+        <tr><th>조문</th><th>내용</th><th class="c">시행</th><th>적용 대상 (부칙)</th></tr>
+        <tr><td class="k">제11조⑫ · 제22조②</td><td><span class="ln">허가권자는 국토교통부령으로 정하는 숙박시설 허가 시 사용승인 요건을 안내 <span class="m">(제11조⑫ 신설)</span></span><span class="ln">사용승인 검사에 <span class="k">분양계약이 숙박업 시설 · 설비기준에 적합하게 체결되었는지</span> 추가, 해당 숙박시설은 조례에 따른 검사 생략 대상에서 제외 <span class="m">(제22조②)</span></span></td><td class="c"><span class="st on">2026. 2. 27.</span></td><td>시행 이후 건축허가 신청 또는 건축신고분부터 <span class="m">(건축위원회 심의 신청 포함)</span></td></tr>
+        <tr><td class="k">제77조의15②2호</td><td>결합건축 대상의 '「빈집 및 소규모주택 정비에 관한 특례법」에 따른 빈집'을 '「빈 건축물 정비 및 지원에 관한 특별법」에 따른 빈 건축물'로 변경 <span class="m">(타법개정)</span></td><td class="c"><span class="st next">2027. 9. 9.</span></td><td>—</td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- 4-2. 위반건축물 · 사후관리 -->
+<section class="page" data-src="출처 : 국가법령정보센터 건축법 원문 대조 — 2027. 2. 12. 시행판(법률 제21880호) · 2026. 2. 27. 시행판(법률 제21035호) (13쪽)">
+  <div class="content">
+    <div class="ph"><h1>위반건축물 제재 강화 · 사용승인 후 사후관리</h1><span class="cat">법률 제21880호 · 2027. 2. 12. 시행</span><span class="st next">시행예정</span></div>
+    <div class="card">
+      <div class="ch">조문별 원문 대조<small>개정 전 → 개정 후</small></div>
+      <table>
+        <colgroup><col style="width:15%"><col style="width:24%"><col><col style="width:13%"></colgroup>
+        <tr><th>조문</th><th>개정 전</th><th>개정 후</th><th>구분</th></tr>
+        <tr><td class="k">제22조의2<span class="no">사용승인 건축물 사후관리</span></td><td>—</td><td>허가권자는 사용승인을 받은 건축물 중 <span class="a">단독주택 등 대통령령으로 정하는 건축물</span>이 승인받은 대로 유지 · 관리되고 있는지 조사하여야 함 · 절차와 방법은 국토교통부령<span class="ln m">대상 건축물 · 조사 절차는 기준일 현재 하위 법령 개정 없음</span></td><td>신설</td></tr>
+        <tr><td class="k">제79조⑤<span class="no">실태조사</span></td><td>위반 대지 · 건축물 실태 파악을 위해 조사를 <span class="del">할 수 있다</span></td><td>조사를 <span class="ins">연 1회 이상 정기적으로 실시하여야 한다</span> · 위반행위 예방 등 필요 시 수시조사 가능</td><td>의무화</td></tr>
+        <tr><td class="k">제79조⑦<span class="no">구상권</span></td><td>—</td><td>시정명령을 받은 건축주등이 <span class="w">자기 비용으로 시정명령을 이행한 경우</span>, 대통령령으로 정하는 바에 따라 <span class="w">그 책임이 있는 자에게 구상권</span> 행사 가능</td><td>신설</td></tr>
+        <tr><td class="k">제79조⑧⑨<span class="no">자료 요청</span></td><td>—</td><td>시정명령 · 실태조사를 위해 과세정보 등 자료를 관리기관에 요청 가능 · 받은 자료의 목적 외 사용 · 제공 · 누설 금지 <span class="m">(위반 시 제111조 제9호 벌칙)</span></td><td>신설</td></tr>
+        <tr><td class="k">제80조②<span class="no">이행강제금 가중</span></td><td>영리목적 · 상습 위반 등은 <span class="del">100분의 100의 범위</span>에서 조례로 가중</td><td><span class="ins">100분의 50 이상 100분의 100 이하</span>의 범위에서 조례로 가중</td><td>하한 신설</td></tr>
+        <tr><td class="k">제80조⑤<span class="no">반복 부과</span></td><td>1년 2회 이내 조례로 정하는 횟수만큼 반복 부과 · 징수<span class="del">할 수 있다</span></td><td>반복 부과 · 징수<span class="ins">하여야 한다</span> · <span class="ins">최초 부과 다음 연도부터 금액 가중</span> (대통령령)</td><td>의무화</td></tr>
+        <tr><td class="k">제80조의3</td><td>—</td><td>국토교통부장관은 위반건축물 조치 · 이행강제금 업무 처리에 필요한 <span class="a">위반건축물관리지침</span>을 작성 · 고시 가능</td><td>신설</td></tr>
+        <tr><td class="k">제108조①1호<br>제110조 1호</td><td>허가 · 용도변경 · 건폐율 · 용적률 · 높이 등 위반 시 처벌 대상 : 건축주 및 <span class="del">공사시공자</span></td><td>처벌 대상 : 건축주 및 <span class="ins">이를 설계 또는 시공한 자</span><span class="ln m">도시지역 3년 이하 징역 또는 5억원 이하 벌금 / 도시지역 밖 2년 이하 징역 또는 1억원 이하 벌금</span></td><td>대상 확대</td></tr>
+        <tr><td class="k">제113조①6호</td><td>—</td><td>제79조⑤ 실태조사 또는 제87조① 검사 · 시험을 <span class="w">거부 · 방해 · 기피</span>한 자 : 200만원 이하 과태료</td><td>과태료</td></tr>
+        <tr><td class="k">부칙 제5조</td><td colspan="3">시행 전에 제79조에 따라 시정명령을 받은 위반내용은 제80조②⑤ 개정규정에도 불구하고 종전 규정에 따름</td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- 5. 설비 · 서류 -->
+<section class="page" data-src="출처 : 국가법령정보센터 설비기준 규칙(제1531 · 1614호) · 건축법 시행규칙(제1567호) 본문 대조, 국민참여입법센터 (13쪽)">
+  <div class="content">
+    <div class="ph"><h1>건축설비 · 인허가 서류</h1><span class="cat">모두 시행중</span></div>
+    <div class="card">
+      <div class="ch">건축물의 설비기준 등에 관한 규칙<small>국토교통부령 제1614호 · 2026. 8. 24. 공포 · 시행</small><span class="rt"><span class="st on">시행중</span></span></div>
+      <table>
+        <colgroup><col style="width:14%"><col style="width:15%"><col><col style="width:22%"></colgroup>
+        <tr><th>대상</th><th>조문</th><th>개정 조문 내용</th><th>개정 취지</th></tr>
+        <tr><td class="law">데이터센터<br>승용승강기</td><td>별표 1의2 비고 제3호 <span class="m">(신설)</span><span class="ln m">규칙 제5조 관련</span></td><td>별표 1의2 라목 「그 밖의 시설」 중 <span class="k">데이터센터</span>는 승용승강기 설치 대수를 산정할 때 <span class="a">서버실 · 전산실 면적을 제외한 거실 면적 합계</span>로 산정</td><td>면적 대비 이용 인원이 적은 데이터센터의 승강기 대수 과다 산정 해소</td></tr>
+        <tr><td class="law">신축공동주택등<br>기계환기설비</td><td>별표 1의5 제2호 <span class="m">(문장 추가)</span><span class="ln m">규칙 제11조 관련</span></td><td>각 실별 필요 환기량을 합산할 때 <span class="a">별도 환기설비가 설치된 욕실 · 화장실은 제외</span>할 수 있음</td><td>욕실 · 화장실 외 공간만 기계환기 용량 산정</td></tr>
+      </table>
+    </div>
+    <div class="card">
+      <div class="ch">급수 배관 — 제18조 제5호 · 제7호 원문 대조<small>직전판 국토교통부령 제1531호와 비교</small></div>
+      <table>
+        <colgroup><col style="width:7%"><col><col></colgroup>
+        <tr><th>호</th><th>개정 전</th><th>개정 후 (2026. 8. 24.)</th></tr>
+        <tr><td class="k">제5호</td><td>급수 및 저수탱크는 「<span class="del">수도시설의 청소 및 위생관리 등에 관한 규칙</span>」 <span class="del">별표 1</span>의 규정에 의한 저수조설치기준에 적합한 구조로 할 것</td><td>급수 및 저수탱크는 「<span class="ins">수도법 시행규칙</span>」 <span class="ins">별표 3의2</span>에 따른 저수조설치기준에 적합한 구조로 할 것</td></tr>
+        <tr><td class="k">제7호</td><td>먹는물용 급수관은 「<span class="del">수도법 시행규칙」 제10조 및 별표 4</span>에 따른 위생안전기준에 적합한 수도용 자재 및 제품을 사용할 것</td><td>먹는물용 급수관은 「<span class="ins">수도법 시행령」 제24조 및 별표 1의2</span>에 따른 위생안전기준에 적합해야 하고, <span class="ins">같은 영 제24조의2</span>에 따른 수도용 자재와 제품을 사용할 것</td></tr>
+      </table>
+    </div>
+    <div class="card">
+      <div class="ch">건축법 시행규칙<small>국토교통부령 제1567호 · 2026. 2. 27. 시행</small><span class="rt"><span class="st on">시행중</span></span></div>
+      <table>
+        <colgroup><col style="width:16%"><col></colgroup>
+        <tr><th>조문 · 서식</th><th>개정 내용</th></tr>
+        <tr><td class="k">제13조①<span class="ln m" style="font-weight:400">별지 제8호서식</span></td><td><span class="a">가설건축물 축조신고</span> 시 신고서에 첨부할 서류
+          <ol class="n" style="margin-top:.6mm"><li>가설건축물의 배치도 및 평면도</li><li>대지사용승낙서 (다른 사람이 소유한 대지인 경우만)</li></ol>
+          <span class="ln m">집합건물의 공용부분을 변경하는 경우 「집합건물법」 제15조제1항에 따른 결의가 있었음을 증명하는 서류로 갈음 가능</span></td></tr>
+        <tr><td class="k">제19조④4호<span class="ln m" style="font-weight:400">별지 제22호서식</span></td><td>감리보고서 첨부서류 <span class="a">품질시험성과 총괄표</span>의 제출 대상을 「건설기술 진흥법」 제55조제2항 적용 공사로 명시</td></tr>
+        <tr><td class="k">별지 제21호서식</td><td>서식 내 "감리원"을 "건축사보 또는 감리원"으로 변경</td></tr>
+        <tr><td class="k">제8 · 16 · 17조</td><td><span class="ln">생활숙박시설 건축허가 시 사용승인 요건 안내 (법 제11조⑫ 시행)</span><span class="ln">사용승인 신청 시 분양계약이 숙박업 시설기준에 적합함을 증명하는 서류 제출 (법 제22조② 시행)</span></td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- 6. 일조 · 기타 시행령 -->
+<section class="page" data-src="출처 : 국가법령정보센터 건축법 제61조 · 시행령 제86조(제36541 · 36817호) · 제19조의2(제35082 · 35717호) 원문 대조 (13쪽)">
+  <div class="content">
+    <div class="ph"><h1>일조 이격거리 · 건축법 시행령 기타 개정</h1><span class="cat">모두 시행중</span></div>
+    <div class="card">
+      <div class="ch">정북방향 일조 이격거리 — 원문 대조<small>법률 제21880호 · 대통령령 제36817호 · 2026. 11. 12. 시행</small><span class="rt"><span class="st on">시행중</span></span></div>
+      <table>
+        <colgroup><col style="width:17%"><col><col></colgroup>
+        <tr><th>구분</th><th>개정 전 — 시행령 제86조①</th><th>개정 후 — 건축법 제61조①</th></tr>
+        <tr><td class="k">근거</td><td>법 제61조①의 위임으로 시행령에서 규정, 건축조례로 거리 결정</td><td><span class="a">법률에 직접 규정</span>, 각 호 범위에서 지자체 조례로 거리 결정 · 시행령 제86조① 삭제</td></tr>
+        <tr><td class="k">높이 10m 이하 부분</td><td>인접 대지경계선으로부터 1.5m 이상</td><td>인접 대지경계선으로부터 1.5m 이상 <span class="m">(동일)</span></td></tr>
+        <tr><td class="k">높이 10m 초과 부분</td><td>해당 건축물 각 부분 높이의 1/2 이상</td><td><span class="ln kv"><span class="lbl">10~17m</span><span><span class="ins">5m 이상</span></span></span><span class="ln kv"><span class="lbl">17m 초과</span><span>각 부분 높이의 1/2 이상</span></span></td></tr>
+        <tr><td class="k">적용 제외</td><td>제86조② 1~3호 (구역 내 20m 이상 도로 접한 대지, 건축협정구역, 정북 인접대지가 주거지역 아닌 경우)</td><td>법 제61조① 단서 위임 → 시행령 제86조②로 같은 3개 경우 규정</td></tr>
+        <tr><td class="k">적용 시점</td><td colspan="2">시행(2026. 11. 12.) 이후 건축허가 신청(건축위원회 심의 신청 포함) · 건축신고분부터 (법률 제21880호 부칙 제4조)</td></tr>
+      </table>
+    </div>
+    <div class="grid2">
+      <div class="card">
+        <div class="ch">대통령령 제36817호<small>11. 10. 공포 · 11. 12. 시행</small></div>
+        <table>
+          <colgroup><col style="width:30%"><col style="width:14%"><col></colgroup>
+          <tr><th>항목</th><th>조문</th><th>개정 내용</th></tr>
+          <tr><td class="law">다세대 · 다가구주택 면적</td><td>별표 1</td><td>주택으로 쓰는 바닥면적 합계 660㎡ 이하 → <span class="a">1,000㎡ 미만</span></td></tr>
+          <tr><td class="law">다가구주택 층수</td><td>별표 1</td><td>주택으로 쓰는 층수 3개 층 이하 → <span class="a">4개 층 이하</span></td></tr>
+          <tr><td class="law">다세대 주민공동시설</td><td>제6조 등</td><td>건축허가를 받아 짓는 다세대주택의 주민공동시설은 용적률 산정 시 연면적에서 제외</td></tr>
+          <tr><td class="law">국방 · 보안시설</td><td>별표 1</td><td>국방 · 군사시설 및 국가보안시설 관련 용도 분류 정비</td></tr>
+        </table>
+      </div>
+      <div class="card">
+        <div class="ch">기타 대통령령</div>
+        <table>
+          <colgroup><col style="width:27%"><col></colgroup>
+          <tr><th>번호 · 시행</th><th>개정 내용</th></tr>
+          <tr><td class="law">제36541호<span class="no">7. 28. 공포 · 시행</span></td><td>제27조①11호 신설 : 산지 또는 산지 경계로부터 50m 이내 대지의 <span class="a">변전소</span>는 대지 안의 조경 의무 예외</td></tr>
+          <tr><td class="law">제35717호<span class="no">2025. 8. 26. 공포 · 해당 조문 2. 27. 시행</span></td><td>제19조의2⑦ : 설계자를 공사감리자로 지정할 수 있는 건축사의 설계공모 당선 · 수상 실적 기간 최근 <span class="del">10년</span> → <span class="ins">5년</span> · 제120조 규제 재검토(2년 주기) 신설</td></tr>
+          <tr><td class="law">제36586 · 36587호<span class="no">8. 18. 타법개정 · 9. 18. 시행</span></td><td>제118조①11호 · 제119조①2호가목5) 인용 법령 제명 변경 (재생에너지법, 수소경제법 반영)</td></tr>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 7. 고시 ① -->
+<section class="page" data-src="출처 : 국가법령정보센터 행정규칙 현행 · 직전판 본문 대조 (13쪽)">
+  <div class="content">
+    <div class="ph"><h1>행정규칙(고시) ①</h1><span class="cat">현행판 · 직전판 원문 대조</span></div>
+    <div class="card">
+      <div class="ch">실내건축의 구조 · 시공방법 등에 관한 기준<small>국토교통부고시 제2026-38호 · 2026. 1. 22. 시행 · 직전판 제2020-742호</small><span class="rt"><span class="st on">시행중</span></span></div>
+      <table>
+        <colgroup><col style="width:13%"><col><col><col style="width:22%"></colgroup>
+        <tr><th>조문</th><th>개정 전 (2020. 10. 22.)</th><th>개정 후 (2026. 1. 22.)</th><th>변경 내용</th></tr>
+        <tr><td class="k">제9조③1호</td><td>구획하는 공간은 상 · 하 2개 이하로 하고, 그 바닥면에서 천장면까지의 높이는 1.7미터 이하로 할 것</td><td>구획하는 공간은 상 · 하 2개 이하로 하고, 그 바닥면에서 천장면까지의 높이는 1.7미터 이하<span class="ins">(하층부는 제외한다)</span>로 할 것</td><td>복층 <span class="a">하부 공간은 1.7m 높이 제한 제외</span>, 상부는 1.7m 이하 유지</td></tr>
+        <tr><td class="k">적용 대상</td><td colspan="3"><span class="ln">제2조제3호 : 건축법 시행령 별표 1 제3호나목 · 제4호아목 건축물(휴게음식점 · 제과점 등)에서 칸막이로 거실 일부를 가로 또는 가로 · 세로로 구획하는 경우</span><span class="ln m">그 밖의 조문은 직전판과 동일 (본문 전체 대조)</span></td></tr>
+      </table>
+    </div>
+    <div class="card">
+      <div class="ch">건축물의 설계도서 작성기준<small>국토교통부고시 제2026-669호 · 2026. 11. 30. 시행 · 직전판 제2024-907호</small><span class="rt"><span class="st on">시행중</span></span></div>
+      <table>
+        <colgroup><col style="width:13%"><col></colgroup>
+        <tr><th>조항</th><th>개정 내용</th></tr>
+        <tr><td class="k">1. 목적</td><td>"설계도서의 작성기준 등을 정하고, <span class="ins">설계도서의 품질을 확인함으로써</span>" 문구 추가</td></tr>
+        <tr><td class="k">2.11 · 2.12</td><td><span class="ln">정의 신설 : "전자설계도서 작성 지침"(전자도면(CAD) 기반의 표준화된 도면 관리 · 자료 공유 지침)</span><span class="ln">"한국건축규정 기반 설계도서 품질확인 지침"(「건축기본법」 제25조의 「한국건축규정」 처리 기준 · 작성 방법을 상세히 기재한 지침)</span></td></tr>
+        <tr><td class="k">15 · 16 신설</td><td>국토교통부장관은 <span class="a">대한건축사협회</span>로 하여금 위 지침 2종을 작성 · 보급하여 건축사가 활용하게 할 수 있음 (작성 · 보급 시 국토교통부장관과 협의)</td></tr>
+        <tr><td class="k">17 · 18</td><td>적용의 예외 · 재검토 기한 조항 번호 이동, 재검토 기준일 2027. 1. 1.로 변경</td></tr>
+      </table>
+    </div>
+    <div class="card">
+      <div class="ch">건축물 안전영향평가 세부기준<small>국토교통부고시 제2026-211호 · 2026. 4. 24. 시행 · 직전판 제2021-1382호</small><span class="rt"><span class="st on">시행중</span></span></div>
+      <div class="cb"><ul class="b">
+        <li><span class="k">본문 대조 결과</span> : 제1조 ~ 부칙까지 본문 조문은 직전판과 <span class="k">동일</span> — 신설 부칙은 시행일(발령일) 조항만 둠</li>
+        <li><span class="k">변경 위치</span> : 별표 1(제출서류) · 별표 2(검토항목) 첨부 파일 <span class="unc">— 직전판 별표 파일이 국가법령정보센터에 제공되지 않아 항목별 대조는 할 수 없음</span></li>
+      </ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- 8. 고시 ② · 법령체계도 전수 확인 -->
+<section class="page" data-src="출처 : 국가법령정보센터 「건축법」 법령체계도(2026. 12. 14. 열람) · 각 행정규칙 연혁 (13쪽)">
+  <div class="content">
+    <div class="ph"><h1>행정규칙(고시) ② · 법령체계도 전수 확인</h1><span class="cat">법령 9종 · 행정규칙 35종</span></div>
+    <div class="card">
+      <div class="ch">기타 고시 개정<small>현행판 · 직전판 본문 대조</small></div>
+      <table>
+        <colgroup><col style="width:25%"><col style="width:17%"><col></colgroup>
+        <tr><th>행정규칙</th><th class="c">번호 · 시행</th><th>대조 결과</th></tr>
+        <tr><td class="law">엔지니어링사업대가의 기준<span class="no">산업통상부 고시 · 직전판 제2024-217호</span></td><td class="c">제2026-124호<br>2026. 11. 20.</td><td><span class="ln">제6장 「대가 산출 내역의 공개」 신설 — 제32조 : 발주청은 별지 제1 · 2호 서식의 대가 산출 내역서 작성 / 제33조 : 입찰공고(수의계약은 안내공고) 시 과업내용서에 포함해 입찰참가자에게 공개</span><span class="ln m">재검토기한 제32조 → 제34조 이동</span></td></tr>
+        <tr><td class="law">건축물의 에너지절약설계기준<span class="no">품질인정 시험 · 검사 비용 고시 동일</span></td><td class="c">제2026-360호<br>2026. 7. 8.</td><td>정부조직 개편 반영 — 인용 고시 · 공동부령의 소관부처 명칭(산업통상자원부 · 환경부 → 기후에너지환경부, 산업통상자원부 → 산업통상부)만 변경, 기준 수치 변경 없음</td></tr>
+        <tr><td class="law">방송 공동수신설비의 설치기준에 관한 고시</td><td class="c">제2026-17호<br>2026. 6. 16.</td><td>재검토기한 조문의 주체를 과학기술정보통신부장관 → 방송미디어통신위원회로 변경, 그 밖의 조문 동일</td></tr>
+      </table>
+    </div>
+    <div class="card">
+      <div class="ch">법령체계도 수록 법령 · 행정규칙 확인 결과<small>각 법령 · 행정규칙의 연혁(시행예정 포함)에서 2026년 공포 · 발령 · 시행분 확인</small></div>
+      <div class="cb lst">
+        <div><span class="k">2026년 개정 있음</span> <span class="m">(본 자료 수록)</span> : 건축법 · 건축법 시행령 · 건축법 시행규칙 · 설비기준 규칙 · 피난방화규칙 · 실내건축 기준 · 안전영향평가 세부기준 · 설계도서 작성기준 · 에너지절약설계기준 · 품질인정 시험 · 검사 비용 · 엔지니어링사업대가의 기준 · 방송 공동수신설비 설치기준</div>
+        <div><span class="k">2026년 개정 없음 — 법령</span> : 건축물대장 규칙(2025. 7. 31.) · 구조기준 규칙(2024. 12. 17.) · 지능형건축물 인증 규칙(2017. 3. 31.) · 표준설계도서 운영 규칙(2024. 7. 12.)</div>
+        <div><span class="k">2026년 개정 없음 — 행정규칙</span> : 건축구조기준(2024. 12. 24.) · 물막이설비 설치 기술기준(2023. 8. 25.) · 지하공간 수방기준(2024. 11. 21.) · 품질인정 및 관리기준(2025. 9. 19.) · 고강도 콘크리트 내화성능 관리기준(2008. 7. 21.) · 벽체 차음구조 인정기준(2023. 1. 12.) · 층간 바닥충격음 차단 구조기준(2018. 9. 21.) · 건축행정시스템 운영규정(2021. 2. 18.) · 건축공사 감리세부기준(2024. 7. 10.) · 화재안전 모니터링 전문기관 지정(2021. 10. 7.) · 구조안전 모니터링 전문기관 지정(2024. 2. 1.) · 면적 · 높이 등 세부 산정기준(2021. 12. 30.) · 건축위원회 심의 기준(2023. 12. 29.) · 기숙사 건축기준(2023. 3. 15.) · 다중생활시설 건축기준(2021. 7. 14.) · 리모델링이 용이한 공동주택 기준(2018. 12. 7.) · 발코니 구조변경 설치기준(2018. 12. 7.) · 생활숙박시설 건축기준(2021. 11. 2.) · 생활숙박시설 오피스텔 용도변경 화재안전성 인정기준(2025. 7. 18.) · 오피스텔 건축기준(2024. 12. 30.) · 조경기준(2022. 1. 7.) · 특별건축구역 운영 가이드라인(2025. 12. 31.) · 특수구조 건축물 대상기준(2018. 12. 7.) · 지능형건축물 인증기준(2020. 12. 10.) · 건축공사 표준계약서(2016. 4. 8.) · 공사감리 표준계약서(2019. 12. 31.) · 설계표준계약서(2019. 12. 31.) · 범죄예방 건축기준(2021. 7. 1.)</div>
+        <div class="m">괄호는 현행판 시행일 · 연혁상 시행예정판 없음 · 법령체계도 「관계법령」 항목은 비어 있음</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 11. 장애인 편의시설 -->
+<section class="page" data-src="출처 : 국가법령정보센터 장애인등편의법 법령체계도 · 제 · 개정문(법률 제21116 · 21697호, 대통령령 제36810 · 35947호, 보건복지부령 제1166호) · 원문 대조 (13쪽)">
+  <div class="content">
+    <div class="ph"><h1>장애인 편의시설</h1><span class="cat">장애인 · 노인 · 임산부 등의 편의증진 보장에 관한 법률</span></div>
+    <div class="card">
+      <div class="ch">개정 내용<small>개정 전 → 개정 후</small></div>
+      <table>
+        <colgroup><col style="width:17%"><col style="width:13%"><col><col style="width:14%"></colgroup>
+        <tr><th>법령 · 조문</th><th class="c">공포 · 시행</th><th>개정 내용</th><th class="c">상태</th></tr>
+        <tr><td class="law">시행령 별표 2<span class="no">대통령령 제36810호 · 제3호가목(7) 단서</span></td><td class="c">11. 10.<br>11. 10.</td><td><span class="ln">화장실 <span class="k">영유아용 거치대</span>를 설치하지 않을 수 있는 시설</span><span class="ln"><span class="del">2024. 6. 1. ~ 2025. 5. 31. 설치하는 경로당</span> → <span class="ins">「노인복지법」 노인의료복지시설과 경로당 (설치 시기 무관)</span></span></td><td class="c"><span class="st on">시행중</span></td></tr>
+        <tr><td class="law">시행규칙 별표 3<span class="no">보건복지부령 제1166호 · 비고 제4호 신설</span></td><td class="c">4. 1.<br>7. 2.</td><td>장례식장(병원 · 화장시설 내 장례식장 포함) <span class="k">빈소 바닥면에 높이 차이가 있고 경사로가 설치되지 않은 경우 휴대용 경사로 비치</span></td><td class="c"><span class="st on">시행중</span></td></tr>
+        <tr><td class="law">법 제16조 · 제27조①4호<span class="no">법률 제21116호</span></td><td class="c">2025. 11. 11.<br>11. 12.</td><td>공공건물 · 공중이용시설 시설주가 갖추어야 할 용품에 <span class="ins">보청기기 보조장비</span> 추가 (보청기기 → 보청기기 및 보청기기 보조장비) · 미비치 시정명령 불이행 과태료 조항 동일 정비</td><td class="c"><span class="st on">시행중</span></td></tr>
+        <tr><td class="law">법 제9조의4 신설<span class="no">법률 제21697호 · 편의시설 모니터링</span></td><td class="c">5. 26.<br>2027. 5. 27.</td><td><span class="ln">① 시설주관기관은 설치된 편의시설이 제8조 설치기준에 적합한지 <span class="k">모니터링</span> 가능</span><span class="ln">② 설치기준에 맞게 유지 · 관리되지 않거나 훼손 · 철거된 경우 시설주등에 통보하고 기간을 정해 <span class="w">보수 · 개선 · 원상회복 명령</span> 등 조치 가능</span><span class="ln m">③④ 확인 업무 대행 법인 · 단체에 위탁 · 비용 지원 가능, ⑤ 세부사항은 보건복지부령 · 시행 이후 모니터링분부터 적용(부칙 제2조)</span></td><td class="c"><span class="st next">시행예정</span></td></tr>
+        <tr><td class="law">시행령 제7조의3 등<span class="no">대통령령 제36810호</span></td><td class="c">11. 10.<br>11. 10.</td><td>장애인전용주차구역 주차표지 발급 대상 차량 추가(재가노인복지시설 · 장기요양기관 차량, 장애아동 가정위탁 보호자 차량), 위탁 종료 후 사용 시 회수 <span class="m">(운영 사항)</span></td><td class="c"><span class="st on">시행중</span></td></tr>
+        <tr><td class="law">시행령 제6조의2③1호<span class="no">대통령령 제35947호 (타법개정)</span></td><td class="c">2025. 12. 30.<br>1. 2.</td><td>정부조직 개편에 따른 부처명 변경(기획재정부 → 재정경제부 등)</td><td class="c"><span class="st on">시행중</span></td></tr>
+      </table>
+    </div>
+    <div class="card">
+      <div class="ch">법령체계도 확인 결과<small>2026. 12. 14. 열람 · 각 법령 · 행정규칙 연혁</small></div>
+      <div class="cb lst">
+        <div><span class="k">법령</span> : 법률 · 시행령 · 시행규칙 — 위 표에 수록</div>
+        <div><span class="k">행정규칙</span> : 보철용 차량 지원 지침(훈령 제165호, 2026. 9. 1.) · 장애정도판정기준(고시 제2025-228호, 2026. 7. 1. 시행) — 장애인 복지 행정 사항으로 시공 관련 없음 · 편의시설 이행강제금 산정기준(2018. 8. 29.) — 2026년 개정 없음</div>
+        <div><span class="k">체계도 외 관련 부령</span> : 장애물 없는 생활환경 인증에 관한 규칙(국토교통부령 제1623호 · 보건복지부령 제1201호, 2026. 9. 15.) — 인증기관 지정 신청 서류(사업자등록증 사본) 정비로 인증 기준 변경 없음</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 12. 주차장법 -->
+<section class="page" data-src="출처 : 국가법령정보센터 주차장법 법령체계도 · 제 · 개정문(법률 제21185 · 21413호, 대통령령 제36623호, 국토교통부령 제1572호) · 원문 대조 (13쪽)">
+  <div class="content">
+    <div class="ph"><h1>주차장법</h1><span class="cat">법률 · 시행령 · 시행규칙(일반)</span><span class="sub">기계식주차장 기준은 12쪽</span></div>
+    <div class="card">
+      <div class="ch">개정 내용<small>개정 전 → 개정 후</small></div>
+      <table>
+        <colgroup><col style="width:17%"><col style="width:13%"><col><col style="width:14%"></colgroup>
+        <tr><th>법령 · 조문</th><th class="c">공포 · 시행</th><th>개정 내용</th><th class="c">상태</th></tr>
+        <tr><td class="law">법 제19조의5②3호 삭제<span class="no">법률 제21185호</span></td><td class="c">2025. 12. 2.<br>6. 3.</td><td><span class="ln">지자체가 조례로 정할 수 있던 사항 중 <span class="del">부설주차장의 주차대수 중 기계식주차장치의 비율</span> 삭제</span><span class="ln m">조례로 정할 수 있는 사항은 기계식주차장치의 설치대수 · 종류만 남음 · 같은 법률의 주차전용건축물 높이 특례 정비(제12조의2)는 2025. 12. 2. 시행</span></td><td class="c"><span class="st on">시행중</span></td></tr>
+        <tr><td class="law">시행령 제6조④3호 신설<span class="no">대통령령 제36623호 · 부설주차장 설치 면제</span></td><td class="c">8. 25.<br>8. 28.</td><td><span class="ln">제1 · 2종 근린생활시설 또는 지식산업센터를 <span class="k">호실별 전용면적 30㎡ 미만 오피스텔</span>로 용도변경하는 경우 <span class="m">(2027. 12. 31.까지 허가 신청 · 신고분)</span>, 아래 중 하나에 해당하면 <span class="ins">부설주차장 추가 확보 면제</span> 가능</span><span class="ln">가. 부지 경계 직선 300m 또는 도보 600m 이내에 국가기관등이 설치한 주차장을 이용할 수 있는 경우</span><span class="ln">나. 시장 · 군수 · 구청장이 주차장 확보율 · 이용 실태 · 교통 여건을 고려해 추가 확보가 필요 없다고 인정하는 경우</span></td><td class="c"><span class="st on">시행중</span></td></tr>
+        <tr><td class="law">법 제6조의3 · 제15조 · 제30조<span class="no">법률 제21413호 · 시행령 제3조</span></td><td class="c">2. 27.<br>8. 28.</td><td><span class="ln">노외 · 부설주차장 <span class="k">출입구에 주차해 진출입을 막는 행위 금지</span> — 과태료(1차 100만원 · 2차 300만원 · 3차 이상 500만원), 이동 권고 · 견인 등 조치 가능</span><span class="ln">국가기관등이 설치한 무료 주차장에서 1개월 이상(분해 · 파손 차량 15일) 계속 주차 금지 — 과태료(30 · 50 · 100만원)</span></td><td class="c"><span class="st on">시행중</span></td></tr>
+        <tr><td class="law">법 제12조⑥ 삭제<span class="no">법률 제21413호 · 시행령 제5조 삭제</span></td><td class="c">2. 27.<br>8. 28.</td><td>시 · 도지사의 <span class="del">노외주차장 설치 제한지역 지정제도</span> 폐지</td><td class="c"><span class="st on">시행중</span></td></tr>
+        <tr><td class="law">시행규칙 제7조 · 제16조의12 · 제19조<span class="no">국토교통부령 제1572호 (타법개정)</span></td><td class="c">3. 24.<br>3. 24.</td><td>통보 · 제출에 전자적 방식 포함, 제19조 제2 · 5호 삭제 등 행정절차 정비</td><td class="c"><span class="st on">시행중</span></td></tr>
+      </table>
+    </div>
+    <div class="card">
+      <div class="ch">법령체계도 확인 결과<small>2026. 12. 14. 열람 · 각 법령 · 행정규칙 연혁</small></div>
+      <div class="cb lst">
+        <div><span class="k">2026년 개정 있음</span> : 주차장법(제21185호 일부 · 제21413호) · 시행령(제36623호) · 시행규칙(제1527호 일부 · 제1572호 · 제1604호) · 기계식주차장치의 안전기준 및 검사기준 등에 관한 규정(제2025-557호 · 제2026-160호)</div>
+        <div><span class="k">2026년 개정 없음</span> : 주차장 추락방지시설의 설계 및 설치 세부지침(2016. 3. 25.)</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 13. 기계식주차장 -->
+<section class="page" data-src="출처 : 국가법령정보센터 주차장법 시행규칙(제1527 · 1604호) 제 · 개정문 · 기계식주차장치 안전기준 고시(제2024-680 · 2025-557 · 2026-160호) 원문 대조 (13쪽)">
+  <div class="content">
+    <div class="ph"><h1>기계식주차장 기준</h1><span class="cat">주차장법 시행규칙 · 기계식주차장치 안전기준 고시</span></div>
+    <div class="grid2">
+      <div class="card">
+        <div class="ch">차량 제원 · 치수 상향<small>시행규칙 제1527호 · 고시 제2025-557호 · 3. 31. 시행</small></div>
+        <table>
+          <colgroup><col style="width:34%"><col><col></colgroup>
+          <tr><th>항목 (조문)</th><th>개정 전</th><th>개정 후</th></tr>
+          <tr><td class="law">중형 대상 차량<span class="no">규칙 제16조의2①1호가목</span></td><td>길이 5.05 · 너비 1.9 · 높이 1.55m · 1,850kg 이하</td><td><span class="ins">길이 5.2 · 너비 2.0 · 높이 1.85m · 2,350kg</span> 이하</td></tr>
+          <tr><td class="law">대형 대상 차량 무게<span class="no">같은 호 나목 · 고시 중량</span></td><td>2,200kg 이하</td><td><span class="ins">2,650kg</span> 이하</td></tr>
+          <tr><td class="law">정류장 규모<span class="no">규칙 제16조의2①3호</span></td><td>중형 5.05×1.9m · 대형 길이 5.3m</td><td>중형 <span class="ins">5.2×2.0m</span> · 대형 길이 <span class="ins">5.45m</span></td></tr>
+          <tr><td class="law">출입구 크기<span class="no">규칙 제16조의5①2호</span></td><td>중형 2.3×1.6m · 대형 2.4×1.9m</td><td><span class="ins">너비 2.4m · 높이 1.9m</span> 이상 (구분 없음)</td></tr>
+          <tr><td class="law">주차단위구획<span class="no">규칙 제16조의5①3호</span></td><td>중형 2.2×1.6×5.15m<br>대형 2.3×1.9×5.3m</td><td>중형 <span class="ins">2.3</span>×1.6×<span class="ins">5.3m</span> · 대형 2.3×<span class="ins">1.6</span>×<span class="ins">5.45m</span><span class="ln">높이 1.9m 이상 구획을 <span class="ins">총수의 30% 이상</span></span></td></tr>
+          <tr><td class="law">운반기 바닥 너비<span class="no">규칙 제16조의5①4호</span></td><td>중형 1.9 · 대형 1.95m</td><td>중형 <span class="ins">2.0</span> · 대형 <span class="ins">2.15m</span></td></tr>
+          <tr><td class="k">경과조치</td><td colspan="2">시행 당시 설치된 주차장, 시행 전 건축허가 · 신고 · 건축위원회 심의 신청분(이후 변경 포함)은 종전 규정</td></tr>
+        </table>
+      </div>
+      <div class="card">
+        <div class="ch">자동이송주차장치(주차로봇)<small>시행규칙 제1604호 7. 27. · 고시 제2026-160호 7. 1.</small></div>
+        <table>
+          <colgroup><col style="width:30%"><col></colgroup>
+          <tr><th>항목</th><th>개정 후 기준</th></tr>
+          <tr><td class="law">정의<span class="no">고시 제2조 · 규칙 제6조</span></td><td>운전자 하차 후 주차로봇이 자동차 또는 운반기를 들어 올려 주차구획까지 이송 · 주차 (운반기리프트형 · 타이어리프트형)</td></tr>
+          <tr><td class="law">전면공지<span class="no">규칙 제16조의2①1호다목</span></td><td>너비 10m 이상 · 길이 11m 이상</td></tr>
+          <tr><td class="law">정류장 간주<span class="no">같은 항 제4호</span></td><td>진입로 너비 일방향 3m 이상 · 양방향 6m 이상</td></tr>
+          <tr><td class="law">차로 · 출입구<span class="no">같은 항 제6호 · 제16조의5</span></td><td>차로 높이 2.3m 이상 · 출입구 너비 3m(출입문 설치 시 2.4m) 이상 · 높이 2.3m 이상 · 기존 주차단위구획 크기 기준 미적용</td></tr>
+          <tr><td class="law">안전장치<span class="no">고시 제4조⑯ 등</span></td><td>비상시 수동조작장치 · 이송 중 자동차 이탈 방지 구조 · 장애물감지 정지장치 · 종단경사 4% 주행 성능 · 입출고시간 300초 이내</td></tr>
+          <tr><td class="law">기타<span class="no">규칙 제16조의5①9호</span></td><td>승강기식 주차장치 : 승하차장 안에 사람이 있으면 작동하지 않는 장치 설치</td></tr>
+          <tr><td class="k">경과조치</td><td>규칙 : 시행 전 허가 · 신고 · 심의 신청분은 제16조의2①1호 단서 · 2호다목, 제16조의5①9호 종전 규정 / 고시 : 기존 · 허가분 종전 규정(완화된 기준은 개정 규정)</td></tr>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 9. 유의 · 출처 -->
+<section class="page" data-src="본 자료는 요약 참고자료이며, 적용 전 국가법령정보센터 원문을 확인하십시오.">
+  <div class="content">
+    <div class="ph"><h1>유의사항 · 출처</h1></div>
+    <div class="card">
+      <div class="ch">유의사항</div>
+      <div class="cb"><ul class="b">
+        <li>본 자료는 2026. 12. 14. 기준 <span class="k">공포 · 발령이 확정된 법령 · 행정규칙만</span> 정리한 요약 참고자료임 — 입법예고 · 행정예고 사항은 제외하고, 확정 공포 시 별도 공유</li>
+        <li>현장 적용 여부는 <span class="w">해당 현장의 건축허가 · 신고 신청일과 각 부칙(적용례 · 경과조치)</span>으로 판단하며, 적용 전 국가법령정보센터 원문을 확인</li>
+      </ul></div>
+    </div>
+    <div class="card">
+      <div class="ch">출처 — 국가법령정보센터 (law.go.kr)</div>
+      <div class="cb"><ol class="srcs">
+        <li>「건축법」 법령체계도(상하위법 · 행정규칙) : <a href="https://www.law.go.kr/LSW/lsStmdInfoP.do?lsiSeq=288701&ancYnChk=0">law.go.kr (lsiSeq=288701)</a></li>
+        <li>건축법 현행 · 연혁(법률 제21035 · 21880 · 21901호) : <a href="https://www.law.go.kr/법령/건축법">law.go.kr/법령/건축법</a> · <a href="https://www.law.go.kr/법령/건축법/(21035,20250826)">(21035,20250826)</a> · <a href="https://www.law.go.kr/법령/건축법/(21901,20260908)">(21901,20260908)</a> · <a href="https://www.law.go.kr/법령/건축법/(20270212,21880,20260811)">2027. 2. 12. 시행판</a></li>
+        <li>건축법 시행령 현행 · 연혁 : <a href="https://www.law.go.kr/법령/건축법시행령">law.go.kr/법령/건축법시행령</a> · 직전판 대조 <a href="https://www.law.go.kr/법령/건축법시행령/(36541,20260728)">(36541,20260728)</a> · <a href="https://www.law.go.kr/법령/건축법시행령/(35082,20241217)">(35082,20241217)</a> · <a href="https://www.law.go.kr/법령/건축법시행령/(35717,20250826)">(35717,20250826)</a></li>
+        <li>제36746호 제 · 개정문 : <a href="https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=290833">lsiSeq=290833</a> / 피난 · 방화구조 기준 규칙 제1631호 : <a href="https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=291033">lsiSeq=291033</a></li>
+        <li>건축법 시행규칙 : <a href="https://www.law.go.kr/법령/건축법시행규칙">law.go.kr/법령/건축법시행규칙</a> / 제 · 개정문 : <a href="https://www.law.go.kr/LSW/lsRvsDocListP.do?lsId=006191&chrClsCd=010202">lsId=006191</a></li>
+        <li>설비기준 규칙 현행 · 직전판 : <a href="https://www.law.go.kr/법령/건축물의설비기준등에관한규칙">law.go.kr</a> · <a href="https://www.law.go.kr/법령/건축물의설비기준등에관한규칙/(1531,20251031)">(1531,20251031)</a> / 개정 이유 : <a href="https://opinion.lawmaking.go.kr/lmSts/govLm/2000000327742/detailRP">국민참여입법센터</a></li>
+        <li>실내건축 기준 현행 · 직전판 : <a href="https://www.law.go.kr/행정규칙/실내건축의구조·시공방법등에관한기준">law.go.kr</a> · <a href="https://www.law.go.kr/행정규칙/실내건축의구조·시공방법등에관한기준/(2020-742,20201022)">(2020-742,20201022)</a></li>
+        <li>설계도서 작성기준 현행 · 직전판 : <a href="https://www.law.go.kr/행정규칙/건축물의설계도서작성기준">law.go.kr</a> · <a href="https://www.law.go.kr/행정규칙/건축물의설계도서작성기준/(2024-907,20241231)">(2024-907,20241231)</a></li>
+        <li>안전영향평가 세부기준 현행 · 직전판 : <a href="https://www.law.go.kr/행정규칙/건축물안전영향평가세부기준">law.go.kr</a> · <a href="https://www.law.go.kr/행정규칙/건축물안전영향평가세부기준/(2021-1382,20211223)">(2021-1382,20211223)</a></li>
+        <li>에너지절약설계기준 현행 · 직전판 : <a href="https://www.law.go.kr/행정규칙/건축물의에너지절약설계기준">law.go.kr</a> · <a href="https://www.law.go.kr/행정규칙/건축물의에너지절약설계기준/(2025-738,20251216)">(2025-738,20251216)</a> / 품질인정 시험 · 검사 비용 : <a href="https://www.law.go.kr/행정규칙/건축자재등품질인정의시험ㆍ검사등에드는비용">law.go.kr</a></li>
+        <li>엔지니어링사업대가의 기준 현행 · 직전판 : <a href="https://www.law.go.kr/행정규칙/엔지니어링사업대가의기준">law.go.kr</a> · <a href="https://www.law.go.kr/행정규칙/엔지니어링사업대가의기준/(2024-217,20241231)">(2024-217,20241231)</a></li>
+        <li>방송 공동수신설비의 설치기준에 관한 고시 현행 · 직전판 : <a href="https://www.law.go.kr/행정규칙/방송공동수신설비의설치기준에관한고시">law.go.kr</a> · <a href="https://www.law.go.kr/행정규칙/방송공동수신설비의설치기준에관한고시/(2018-1,20180119)">(2018-1,20180119)</a></li>
+        <li>장애인등편의법 법령체계도 : <a href="https://www.law.go.kr/LSW/lsStmdInfoP.do?lsiSeq=279759&ancYnChk=0">lsiSeq=279759</a> / 제 · 개정문 : 법률 제21116호 <a href="https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=279759">279759</a> · 제21697호 <a href="https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=286251">286251</a> · 시행령 제36810호 <a href="https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=291667">291667</a> · 시행규칙 제1166호 <a href="https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=285263">285263</a> · 인증 규칙 <a href="https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=289879">289879</a></li>
+        <li>주차장법 법령체계도 : <a href="https://www.law.go.kr/LSW/lsStmdInfoP.do?lsiSeq=283743&ancYnChk=0">lsiSeq=283743</a> / 제 · 개정문 : 법률 제21185호 <a href="https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=280143">280143</a> · 제21413호 <a href="https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=283743">283743</a> · 시행령 제36623호 <a href="https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=288729">288729</a> · 시행규칙 제1527호 <a href="https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=279253">279253</a> · 제1572호 <a href="https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=285027">285027</a> · 제1604호 <a href="https://www.law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=288421">288421</a></li>
+        <li>기계식주차장치의 안전기준 및 검사기준 등에 관한 규정 현행 · 직전판 : <a href="https://www.law.go.kr/행정규칙/기계식주차장치의안전기준및검사기준등에관한규정">law.go.kr</a> · <a href="https://www.law.go.kr/행정규칙/기계식주차장치의안전기준및검사기준등에관한규정/(2025-557,20250930)">(2025-557)</a> · <a href="https://www.law.go.kr/행정규칙/기계식주차장치의안전기준및검사기준등에관한규정/(2024-680,20241127)">(2024-680)</a></li>
+        <li>그 밖에 법령체계도 수록 행정규칙 : 국가법령정보센터 각 행정규칙 연혁 목록</li>
+      </ol></div>
+    </div>
+    <div class="card">
+      <div class="ch">출처 — 기타</div>
+      <div class="cb"><ol class="srcs" start="17">
+        <li>국회도서관 — 건축법 일부개정법률안(대안) 주요내용 : <a href="https://www.nanet.go.kr/detail/NABI0000189805">nanet.go.kr</a></li>
+        <li>정책브리핑 — 다세대 · 다가구주택 면적 제한 1,000㎡로 완화(2026. 11. 3.) : <a href="https://www.korea.kr/news/policyNewsView.do?newsId=148974876">korea.kr</a></li>
+      </ol></div>
+    </div>
+  </div>
+</section>
+
+<script>
+{
+  const tabs=['요약','총괄','방화 · 외벽','건축법','위반 · 사후','설비 · 서류','일조 · 시행령','고시 ①','고시 ②','편의시설','주차장법','기계식','출처'];
+  const sheet=document.getElementById('sheet');
+  const tpl=document.getElementById('tpl-top');
+  const pages=[...document.querySelectorAll('section.page')];
+  pages.forEach((p,i)=>{
+    const top=tpl.content.firstElementChild.cloneNode(true);
+    top.querySelector('.tabs').innerHTML=tabs.map((t,j)=>'<a href="#p'+(j+1)+'"><span'+(j===i?' class="on"':'')+'>'+t+'</span></a>').join('');
+    p.id='p'+(i+1);
+    p.prepend(top);
+    const f=document.createElement('div');f.className='foot';
+    const s=document.createElement('span');s.textContent=p.dataset.src||'';
+    f.appendChild(s);
+    f.insertAdjacentHTML('beforeend','<img src="../img/logo.png" alt="CJ대한통운 건설부문"><span class="pn">'+(i+1)+' / '+pages.length+'</span>');
+    p.appendChild(f);
+    sheet.appendChild(p);
+  });
+  const fit=()=>{const z=Math.min(1,(window.innerWidth-16)/1155);sheet.style.zoom=z<1?String(z):'';};
+  addEventListener('resize',fit);
+  addEventListener('beforeprint',()=>{sheet.style.zoom='';});
+  addEventListener('afterprint',fit);
+  fit();
+}
+</script>
+</body>
+</html>
