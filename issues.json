@@ -42,7 +42,8 @@
     "위험물"
    ],
    "effective_note": "시행일 이후 허가 · 신고 · 용도변경 신청분",
-   "posted": null
+   "posted": null,
+   "hidden": true
   }
  ],
  "backlog": [

@@ -228,7 +228,8 @@ def build(kind):
     os.makedirs(os.path.join(out, 'issues'))
     shutil.copytree(os.path.join(ROOT, 'fonts'), os.path.join(out, 'fonts'))
     shutil.copytree(os.path.join(ROOT, 'img'), os.path.join(out, 'img'))
-    issues = sorted([i for i in DATA['issues'] if preview or i['status'] == '발행'], key=lambda i: i['month'])
+    # hidden: 준비본을 미리보기에서도 숨김 (발행되면 무시)
+    issues = sorted([i for i in DATA['issues'] if (i['status'] == '발행') or (preview and not i.get('hidden'))], key=lambda i: i['month'])
     for n, it in enumerate(issues):
         prev = issues[n - 1] if n > 0 else None
         nxt = issues[n + 1] if n + 1 < len(issues) else None
