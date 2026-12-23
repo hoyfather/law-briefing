@@ -189,7 +189,7 @@ def cover(issues, preview, last_checked, annuals):
     annual_html = ('<div class="tools"><h2>연간 종합</h2></div><table><thead><tr><th>연도</th><th>제목 · 요약</th><th>범위</th><th>기준일</th><th class="go"></th></tr></thead><tbody>'
                    + arows + '</tbody></table>') if annuals else ''
     table = ('<table><thead><tr><th>호</th><th>주제 · 요약</th><th>근거</th><th>시행일</th><th class="go"></th></tr></thead><tbody>'
-             + ''.join(rows) + '</tbody></table>') if rows else '<div class="empty">월간 호는 2027년 1월 말부터 매월 게시됩니다.</div>'
+             + ''.join(rows) + '</tbody></table>') if rows else '<div class="empty">월간 호는 2027년 1월 초부터 매월 게시됩니다.</div>'
     title = '건축법령 월간 브리핑' + (' (미리보기)' if preview else '')
     return f'''<!DOCTYPE html>
 <html lang="ko">
@@ -206,7 +206,7 @@ def cover(issues, preview, last_checked, annuals):
 <div class="page">
   <header>
     <div><div class="t1">건축법령 월간 브리핑</div>
-    <div class="t2">CJ대한통운 건설부문 기술팀 · 매월 마지막 주 게시 · 건축법 · 장애인등편의법 · 주차장법 개정사항</div></div>
+    <div class="t2">CJ대한통운 건설부문 기술팀 · 매월 초 게시 · 건축법 · 장애인등편의법 · 주차장법 · 녹색건축법 개정사항</div></div>
     <img src="img/logo.png" alt="CJ대한통운 건설부문">
   </header>
   {latest_html}
