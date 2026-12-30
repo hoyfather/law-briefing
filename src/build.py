@@ -129,6 +129,9 @@ td.eff{white-space:nowrap}
 .pre{display:inline-block;font-size:12px;font-weight:700;color:#8a5200;background:#fff3df;border-radius:4px;padding:1px 7px;margin-left:6px;vertical-align:2px}
 td.go a{display:inline-block;white-space:nowrap;color:var(--blue);text-decoration:none;font-weight:700;border:1px solid #b9d0f2;border-radius:6px;padding:4px 10px;font-size:13px}
 tr.hide{display:none}
+.tools a.btn{font-size:14px;color:var(--ink);text-decoration:none;background:#fff;border:1px solid #c9ced6;border-radius:8px;padding:8px 12px}
+.month{background:#fff;border:1px solid #c9ced6;border-radius:10px;overflow:hidden}
+.month .fit{width:794px;margin:0 auto}
 .empty{background:#fff;border:1px dashed #c9ced6;border-radius:10px;padding:28px;text-align:center;color:var(--sub)}
 footer{margin-top:18px;font-size:13px;color:var(--sub);line-height:1.6}
 @media (max-width:700px){
@@ -144,7 +147,7 @@ footer{margin-top:18px;font-size:13px;color:var(--sub);line-height:1.6}
 @media print{
  html,body{background:#fff}
  .page{max-width:none;padding:0}
- .latest,.tools,td.go,th.go,.noprint{display:none!important}
+ .latest,.tools,.month,td.go,th.go,.noprint{display:none!important}
  .ptitle{display:block;font-size:22px;font-weight:800;margin:16px 0 4px}
  .tools{margin:4px 0 8px}
  table{font-size:12px;border-radius:0}
@@ -153,6 +156,22 @@ footer{margin-top:18px;font-size:13px;color:var(--sub);line-height:1.6}
  tr{break-inside:avoid}
 }
 '''
+
+
+def month_section(it):
+    """발행 목록과 연간 종합 사이: 그달에 게시한 호(가장 최근 호)의 본문을 그대로 보여 준다.
+    호 본문의 표 · 글자 모양이 갑지 서식과 섞이지 않도록 별도 영역(shadow DOM)에 넣고, 좁은 화면에서는 폭에 맞춰 줄인다."""
+    frag = open(os.path.join(ROOT, 'src', it['month'] + '.frag.html'), encoding='utf-8').read().replace('{IMG}', 'img')
+    posted = f' · {kdate(it["posted"])} 게시' if it.get('posted') else ''
+    href = f'issues/{it["month"]}.html'
+    return (f'<div class="tools"><h2>{E(month_label(it["month"]))} <span style="font-size:14px;font-weight:400;color:#5b616b">{E(it["vol"])}{posted}</span></h2>'
+            f'<a class="btn" href="{href}">크게 보기 · 인쇄</a></div>'
+            f'<div class="month" id="month"><div class="fit"><template shadowrootmode="open">\n{frag.strip()}\n</template></div></div>'
+            """<script>
+(function(){const m=document.getElementById('month'),f=m.querySelector('.fit'),t=f.querySelector('template');
+if(t){f.attachShadow({mode:'open'}).appendChild(t.content);t.remove()}
+const fit=()=>{f.style.zoom=Math.min(1,m.clientWidth/794)};fit();addEventListener('resize',fit)})();
+</script>""")
 
 
 def cover(issues, preview, last_checked, annuals):
@@ -174,6 +193,7 @@ def cover(issues, preview, last_checked, annuals):
                        '</div>'
                        f'<div class="h">{E(latest["title"])}</div><div class="s">{E(latest["summary"])}</div></div>'
                        f'<a class="go" href="issues/{latest["month"]}.html">최신호 보기</a></div>')
+    month_html = month_section(latest) if latest else ''
     if not latest and annuals:
         an = annuals[-1]
         latest_html = (f'<div class="latest"><div style="flex:1"><div class="k">연간 종합 · {an["year"]}년 · A4 가로 {an["pages"]}쪽</div>'
@@ -217,6 +237,7 @@ def cover(issues, preview, last_checked, annuals):
     <button onclick="print()">갑지 인쇄</button>
   </div>
   {table}
+  {month_html}
   {annual_html}
   <footer>
     출처 : 국가법령정보센터(law.go.kr) 원문 · 제 · 개정문 대조. 마지막 법령 점검 : {kdate(last_checked)}<br>
